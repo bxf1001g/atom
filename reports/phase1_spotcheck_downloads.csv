@@ -1,0 +1,10 @@
+gene,download_ok,n_bytes,n_rows,error,path,n_variants,n_datasets,n_syn,n_non,n_missense
+BRCA1,y,3747091,11619,cache_hit,data\clinmave\BRCA1.csv,11619.0,11.0,1116.0,408.0,8478.0
+CDH1,n,0,0,progress_timeout,,,,,,
+PAH,n,0,0,progress_timeout,,,,,,
+PTEN,y,4505091,14583,cache_hit,data\clinmave\PTEN.csv,14583.0,6.0,974.0,659.0,12835.0
+TP53,y,4066257,13449,cache_hit,data\clinmave\TP53.csv,13449.0,2.0,1146.0,881.0,11019.0
+LDLR,y,556041,1723,cache_hit,data\clinmave\LDLR.csv,1723.0,1.0,123.0,0.0,660.0
+MSH2,y,7062120,22294,cache_hit,data\clinmave\MSH2.csv,22294.0,1.0,0.0,0.0,22269.0
+BRCA2,y,6458822,19137,cache_hit,data\clinmave\BRCA2.csv,19137.0,10.0,3486.0,880.0,13378.0
+CFTR,n,0,0,progress_timeout,,,,,,

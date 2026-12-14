@@ -1,0 +1,6 @@
+policy,n_overlap,n_lof,n_normal,mave_binary_auc,alphamissense_auc,n_am,path_as_normal,benign_as_lof
+A_exclude_conflicts_LoF_vs_normal,1073,505.0,568.0,0.8950372261677431,0.960538831792077,1073,126.0,4.0
+B_majority_vote_LoF_vs_normal,1090,506.0,584.0,0.8865014463729417,0.9610331135959058,1090,140.0,4.0
+C_continuous_all_keys,1178,,,0.9128113553113553,0.9632600732600733,1178,,
+C_continuous_exclude_conflicts,1073,,,0.9307686255998742,0.960538831792077,1073,,
+D_OLD_biased_prefer_LoF,1173,605.0,568.0,0.9039741816505301,0.9630398032887659,1173,126.0,8.0

@@ -1,0 +1,16 @@
+gene,protein_change,label,prob,error_type,contacts_10A,plddt,blosum62,near_functional_site,review_status,alphamissense
+RB1,S888T,1,0.0022700042,missed_pathogenic,6.0,23.61,1.0,0.0,"criteria provided, single submitter",0.1389
+RB1,S888N,1,0.0026756169,missed_pathogenic,6.0,23.61,1.0,0.0,"criteria provided, multiple submitters, no conflicts",0.2603
+KCNH2,G306W,1,0.0038322287,missed_pathogenic,4.0,31.03,-2.0,0.0,"criteria provided, multiple submitters, no conflicts",0.7748
+SCN5A,S1966F,1,0.004078233,missed_pathogenic,4.0,26.58,-2.0,0.0,"criteria provided, single submitter",0.1355
+TP53,C124W,0,0.994616,false_alarm,24.0,97.62,-2.0,0.0,"criteria provided, single submitter",0.7055
+BRCA1,R1495K,1,0.008878078,missed_pathogenic,8.0,31.83,2.0,0.0,"criteria provided, multiple submitters, no conflicts",0.1077
+TSC2,L1394P,1,0.009091122,missed_pathogenic,4.0,33.22,-3.0,0.0,"criteria provided, single submitter",0.8492
+TSC2,G1408D,1,0.009194597,missed_pathogenic,4.0,28.75,-1.0,0.0,"criteria provided, single submitter",0.1165
+LDLR,Y828H,1,0.00927844,missed_pathogenic,7.0,37.81,2.0,0.0,"criteria provided, multiple submitters, no conflicts",0.4542
+TP53,R283C,0,0.9907154,false_alarm,14.0,96.38,-3.0,0.0,reviewed by expert panel,0.6812
+MSH6,C1129G,0,0.9886824,false_alarm,27.0,94.19,-3.0,0.0,"criteria provided, single submitter",0.5489
+MLH1,Q701H,1,0.013025841,missed_pathogenic,6.0,27.61,0.0,0.0,reviewed by expert panel,0.1008
+HBB,S10C,0,0.9862542,false_alarm,14.0,96.0,-1.0,1.0,"criteria provided, multiple submitters, no conflicts",0.1736
+MSH6,C426F,0,0.9861481,false_alarm,27.0,97.94,-2.0,0.0,"criteria provided, single submitter",0.0787
+LDLR,Y828C,1,0.014337482,missed_pathogenic,7.0,37.81,-2.0,0.0,"criteria provided, multiple submitters, no conflicts",0.4563

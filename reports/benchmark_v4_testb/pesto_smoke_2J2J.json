@@ -1,0 +1,20 @@
+{
+  "pdb": "D:\\Git\\atom\\data\\benchmark_known_interfaces\\apo\\2J2J_trimer.pdb",
+  "device_note": "see stderr",
+  "n_assembly_residues": 546,
+  "n_monomer_residues": 182,
+  "n_channels": 5,
+  "p_assembly_min": 9.280016456614248e-06,
+  "p_assembly_max": 0.271923691034317,
+  "p_monomer_min": 3.2324922358384356e-05,
+  "p_monomer_max": 0.9713659882545471,
+  "mapped_assembly": 182,
+  "mapped_monomer": 182,
+  "outer_n": 41,
+  "outer_p_assembly_ge_0.50": 0,
+  "outer_p_monomer_ge_0.50": 3,
+  "glue_n": 40,
+  "glue_p_monomer_ge_0.50": 22,
+  "monomer_seam_calls_removed_by_outer_mask": 22,
+  "p_in_unit_interval": true
+}

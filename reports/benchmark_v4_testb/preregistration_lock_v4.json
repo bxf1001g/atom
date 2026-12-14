@@ -1,0 +1,14 @@
+{
+  "manifest": "temporal_manifest_v4.json",
+  "manifest_sha256": "3b1d22bc6906b0dc0879ac1ea3d1f685708d154268d2dfd0e3e4fe25e6da7c0c",
+  "manifest_bytes": 9145,
+  "locked_rules_unchanged": [
+    "p_pesto_assembly >= 0.50",
+    "top 10 outer residues per virus",
+    "s_viral = z_esm + z_mpnn_assembly",
+    "10.0 A outer-neighbor mean",
+    "PASS requires enrichment > 1 at 4.5 A and 8.0 A, recall > 0, and Fisher p < 0.05 at 8.0 A on Cohort 1"
+  ],
+  "amendment": "verdict_amendment_v4.json",
+  "note": "The manifest file is the preregistration. This lock records its bytes. Scoring must refuse to continue if the hash changes."
+}

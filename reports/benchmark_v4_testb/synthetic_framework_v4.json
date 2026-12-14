@@ -1,0 +1,98 @@
+{
+  "seed": 20261214,
+  "replicates": 500,
+  "cases": [
+    {
+      "case": "empty_cohort",
+      "status": "INCONCLUSIVE",
+      "n": 0,
+      "called": 0,
+      "enrichment_4.5": null,
+      "enrichment_8.0": null,
+      "p_8.0": null,
+      "note": "No residues. Enrichment and Fisher p are undefined."
+    },
+    {
+      "case": "null_top10",
+      "status": "MIXED",
+      "n": 360,
+      "called": 30,
+      "enrichment_4.5": 1.5,
+      "enrichment_8.0": 1.4814814814814814,
+      "recall_8.0": 0.12345679012345678,
+      "p_4.5": 0.22917078389982118,
+      "p_8.0": 0.10726619452596156,
+      "auroc_8.0": null
+    },
+    {
+      "case": "null_discrete_0.50",
+      "status": "MIXED",
+      "n": 360,
+      "called": 177,
+      "enrichment_4.5": 1.0169491525423728,
+      "enrichment_8.0": 1.1048336472065285,
+      "recall_8.0": 0.5432098765432098,
+      "p_4.5": 0.5219636131837208,
+      "p_8.0": 0.17676617169665174,
+      "auroc_8.0": null
+    },
+    {
+      "case": "anti_aligned_top10",
+      "status": "FAIL",
+      "n": 360,
+      "called": 30,
+      "enrichment_4.5": 0.0,
+      "enrichment_8.0": 0.0,
+      "recall_8.0": 0.0,
+      "p_4.5": 1.0,
+      "p_8.0": 1.0,
+      "auroc_8.0": null
+    },
+    {
+      "case": "planted_signal_top10",
+      "status": "PASS",
+      "n": 360,
+      "called": 30,
+      "enrichment_4.5": 4.5,
+      "enrichment_8.0": 4.444444444444445,
+      "recall_8.0": 0.37037037037037035,
+      "p_4.5": 1.6943447966581402e-08,
+      "p_8.0": 2.6498231632269333e-22,
+      "auroc_8.0": 1.0
+    },
+    {
+      "case": "planted_signal_discrete",
+      "status": "PASS",
+      "n": 360,
+      "called": 81,
+      "enrichment_4.5": 4.444444444444445,
+      "enrichment_8.0": 4.444444444444445,
+      "recall_8.0": 1.0,
+      "p_4.5": 9.206449683646317e-31,
+      "p_8.0": 8.718027815512192e-83,
+      "auroc_8.0": 1.0
+    },
+    {
+      "case": "eight_angstrom_only_top10",
+      "status": "MIXED",
+      "n": 360,
+      "called": 30,
+      "enrichment_4.5": 0.0,
+      "enrichment_8.0": 4.444444444444445,
+      "recall_8.0": 0.37037037037037035,
+      "p_4.5": 1.0,
+      "p_8.0": 2.6498231632269333e-22,
+      "auroc_8.0": null
+    }
+  ],
+  "null_family_wise_pass_rate": 0.068,
+  "clustered_residue_only_significant_rate": 0.212,
+  "interpretation": {
+    "empty_cohort": "INCONCLUSIVE. The bar is not applied to zero viruses.",
+    "null_and_anti": "Independent noise and an anti-aligned score must not be labeled PASS.",
+    "planted_signal": "A score that tracks the planted label must be able to reach PASS. This checks the arithmetic, not a biological model.",
+    "eight_angstrom_only": "Enrichment at the wide label without the close label is MIXED, not PASS.",
+    "family_wise": "Three null top-10 tests, any one of which can PASS, exceed a 0.05 false-pass rate.",
+    "clustering": "Residues that share a label inside a patch make a residue-level Fisher p anti-conservative relative to one test per patch."
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "triad": {
+    "name": "triad_A154_B156_C139",
+    "axial_fraction": 0.7474008035155698,
+    "axial_A": 9.747599564013596,
+    "radial_A": 0.3646766647699372,
+    "clearance_A": 2.474846087634503,
+    "best_nearby_clearance_A": 2.474846087634503,
+    "best_nearby_shift_A": 0.0,
+    "largest_gap_deg": 62.34671132885416,
+    "n_heavy_within_6A": 12,
+    "seed_clearance": 2.474846087634503
+  },
+  "nine": {
+    "name": "nine_M139_N154_S156",
+    "axial_fraction": 0.7475054145743656,
+    "axial_A": 9.754275866599114,
+    "radial_A": 0.010241614180898567,
+    "clearance_A": 2.6956589154068387,
+    "best_nearby_clearance_A": 2.6956589154068387,
+    "best_nearby_shift_A": 0.0,
+    "largest_gap_deg": 61.94127076487311,
+    "n_heavy_within_6A": 9,
+    "seed_clearance": 2.6956589154068387
+  },
+  "center_separation_A": 0.36,
+  "distal_bottleneck_A": 1.15,
+  "distal_bottleneck_axial_A": 17.75,
+  "distal_disk_at_center_A": 2.7,
+  "distal_disk_at_exit_A": 6.67,
+  "proximal_bottleneck_A": 0.97,
+  "proximal_bottleneck_axial_A": -15.25,
+  "proximal_disk_at_center_A": 2.7,
+  "proximal_disk_at_exit_A": 5.18,
+  "path_nine": {
+    "probe_A": 1.5,
+    "exit": "lateral",
+    "exit_axial_A": 10.51,
+    "exit_radial_A": 35.64,
+    "path_nodes": 1403,
+    "seed_voxel_clearance_A": 2.53,
+    "seed_voxel_shift_A": 0.42
+  },
+  "path_triad": {
+    "probe_A": 1.5,
+    "exit": "lateral",
+    "exit_axial_A": 10.51,
+    "exit_radial_A": 35.64,
+    "path_nodes": 1403,
+    "seed_voxel_clearance_A": 2.26,
+    "seed_voxel_shift_A": 0.31
+  },
+  "axis_span_A": [
+    -37.95,
+    25.87
+  ],
+  "triangles": [
+    {
+      "residues": [
+        "A154",
+        "B156",
+        "C139"
+      ],
+      "sidechain_edges_A": [
+        9.43,
+        17.74,
+        15.47
+      ]
+    },
+    {
+      "residues": [
+        "B154",
+        "C156",
+        "A139"
+      ],
+      "sidechain_edges_A": [
+        9.51,
+        17.65,
+        15.35
+      ]
+    },
+    {
+      "residues": [
+        "C154",
+        "A156",
+        "B139"
+      ],
+      "sidechain_edges_A": [
+        9.49,
+        17.57,
+        15.54
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "source": "nine",
+      "target": "loop127",
+      "distance_A": 10.04,
+      "from": "B:S156:O",
+      "to": "B:T135:O"
+    },
+    {
+      "source": "triad",
+      "target": "loop127",
+      "distance_A": 10.04,
+      "from": "B:S156:O",
+      "to": "B:T135:O"
+    },
+    {
+      "source": "nine",
+      "target": "DEDE",
+      "distance_A": 14.38,
+      "from": "A:S156:C",
+      "to": "A:T170:O"
+    },
+    {
+      "source": "triad",
+      "target": "DEDE",
+      "distance_A": 14.38,
+      "from": "B:S156:C",
+      "to": "B:T170:O"
+    },
+    {
+      "source": "nine",
+      "target": "G113_Q114",
+      "distance_A": 13.52,
+      "from": "B:N154:CA",
+      "to": "B:Q114:O"
+    },
+    {
+      "source": "triad",
+      "target": "G113_Q114",
+      "distance_A": 13.53,
+      "from": "A:N154:CA",
+      "to": "A:Q114:O"
+    }
+  ],
+  "dock_n": 113,
+  "dock_hits": [
+    {
+      "server": "HDOCK",
+      "model": "1",
+      "min_A": 3.24,
+      "closest": "B:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "9",
+      "min_A": 3.19,
+      "closest": "A:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "14",
+      "min_A": 3.68,
+      "closest": "A:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "17",
+      "min_A": 2.2,
+      "closest": "C:E104",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "20",
+      "min_A": 2.41,
+      "closest": "C:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "22",
+      "min_A": 2.22,
+      "closest": "B:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "31",
+      "min_A": 3.43,
+      "closest": "A:E104",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "34",
+      "min_A": 2.36,
+      "closest": "A:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "35",
+      "min_A": 3.24,
+      "closest": "B:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "39",
+      "min_A": 3.53,
+      "closest": "C:E104",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "47",
+      "min_A": 3.01,
+      "closest": "B:E104",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "49",
+      "min_A": 4.49,
+      "closest": "A:V103",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "51",
+      "min_A": 3.95,
+      "closest": "C:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "55",
+      "min_A": 3.21,
+      "closest": "A:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "60",
+      "min_A": 3.88,
+      "closest": "B:E104",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "63",
+      "min_A": 2.47,
+      "closest": "B:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "64",
+      "min_A": 2.46,
+      "closest": "B:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "65",
+      "min_A": 2.73,
+      "closest": "C:E104",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "66",
+      "min_A": 3.29,
+      "closest": "C:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "76",
+      "min_A": 4.15,
+      "closest": "B:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "81",
+      "min_A": 2.99,
+      "closest": "B:V103",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "87",
+      "min_A": 3.3,
+      "closest": "A:G105",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "95",
+      "min_A": 2.6,
+      "closest": "A:E104",
+      "within_4.5": true
+    },
+    {
+      "server": "HDOCK",
+      "model": "97",
+      "min_A": 2.79,
+      "closest": "A:G105",
+      "within_4.5": true
+    }
+  ],
+  "dock_closest": {
+    "server": "HDOCK",
+    "model": "17",
+    "min_A": 2.2,
+    "closest": "C:E104",
+    "within_4.5": true
+  },
+  "window_n": 61,
+  "window_both": [
+    {
+      "pos": 38,
+      "wt_aa": "E",
+      "rsa_monomer": 0.391,
+      "rsa_assembly": 0.391,
+      "delta_rsa": 0.0,
+      "partner_cn8": 2,
+      "z_esm": -0.964,
+      "z_mpnn": 0.534,
+      "delta_mpnn": -3.666,
+      "mechanism_label": "Tolerant_or_Mixed",
+      "exposed_and_conserved": true
+    }
+  ],
+  "labels_in_window": {
+    "Oligomer_Interface_Glue": 11,
+    "Surface_Structural_Anchor": 3,
+    "Tolerant_or_Mixed": 47
+  }
+}

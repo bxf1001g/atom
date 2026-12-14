@@ -1,0 +1,34 @@
+[
+  {
+    "name": "VP28_trimer_PmRab7_GTP",
+    "modelSeeds": [],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "TVTKTIETHTDNIETNMDENLRIPVTAEVGSGYFKMTDVSFDSDTLGKIKIRNGKSDAQMKEEDADLVITPVEGRALEVTVGQNLTFEGTFKVWNNTSRKINITGMQMVPKINPSKAFVGSSNTSSFTPVSIDEDEVGTFVCGTTFGAPIAATAGGNLFDMYVHVTYSGT",
+          "count": 3
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "MASRKKILLKVIILGDSGVGKTSLMNQFVNKKFSNQYKATIGADFLTKEVMVDDRLVTMQIWDTAGQERFQSLGVAFYRGADCCVLVYDVTSPNTFKSLDSWRDEFLIQASPRDPDHFPFVVLGNKIDLENRAVSTKRAQQWCHSKNEVPYFETSAKEAINVELAFQTIARNALAQESEVELYNEFPDQIKLTNDNKAKQDACSC",
+          "count": 1
+        }
+      },
+      {
+        "ligand": {
+          "ligand": "CCD_GTP",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "MG",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

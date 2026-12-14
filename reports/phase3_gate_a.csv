@@ -1,0 +1,4 @@
+tag,n_genes,n_clusters,n_rows,mean_delta_rho,frac_func_gt_zs,boot_mean_delta_rho,boot_ci_lo,boot_ci_hi,boot_p_delta_gt_0,gate_a_1_mean_ge_0.03,gate_a_2_frac_ge_0.60,gate_a_3_ci_lo_gt_0,gate_a_pass,n_assays,frac_m2_gt_m1,mean_m2_minus_m1,lock_mode
+M1_affineOFF,25.0,25.0,143317.0,-0.05175171756718276,0.28,-0.0525410903107115,-0.08446229917013034,-0.020733388027233093,0.001,False,False,False,False,,,,
+M2_affineOFF,7.0,7.0,109746.0,-0.08093564050050017,0.14285714285714285,-0.08140885829351112,-0.12053752486688896,-0.041119162685197524,0.0,False,False,False,False,,,,
+m1_vs_m2_assay_ablation,,,,,,,,,,,,,,10.0,0.7,0.00570043902030209,M2

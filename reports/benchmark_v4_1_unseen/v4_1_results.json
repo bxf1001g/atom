@@ -1,0 +1,838 @@
+{
+  "manifest_sha256": "76211ca7722ce425f81d6c9a118212cb175d3b4de1e3547ebd03c15716e4c1d3",
+  "n_targets": 5,
+  "targets": [
+    {
+      "key": "bvdv_e2_4ild",
+      "name": "BVDV-1 E2",
+      "apo_id": "4ILD",
+      "cpx_id": "26NN",
+      "partner_name": "Bovine CD46 SCR1-2",
+      "cpx_deposit_date": "2026-05-07",
+      "gt_meta": {
+        "target_copies": [
+          {
+            "chain": "A",
+            "obs_len": 237,
+            "exact_mapped": 236,
+            "identity": 0.9958
+          },
+          {
+            "chain": "B",
+            "obs_len": 237,
+            "exact_mapped": 236,
+            "identity": 0.9958
+          }
+        ],
+        "partner_chains": {
+          "C": 126,
+          "D": 126
+        },
+        "mapped_n": 233,
+        "mismatches": [
+          [
+            11,
+            "D",
+            "A",
+            96,
+            "N"
+          ],
+          [
+            11,
+            "D",
+            "B",
+            96,
+            "N"
+          ]
+        ],
+        "n_mismatches": 2
+      },
+      "test_a": {
+        "buried_seam": 6,
+        "buried_caught": 6,
+        "buried_pct": 100.0,
+        "glue_n": 15,
+        "glue_leaked_to_outer": 0,
+        "monomer_pesto_seam_fp": 13,
+        "assembly_pesto_on_glue": 2,
+        "pesto_seam_fp_removed": 13,
+        "geometric_outer_n": 114,
+        "mapped_outer_n": 113
+      },
+      "methods": {
+        "v4_atom_viral_patch": {
+          "4.5": {
+            "tp": 2,
+            "fp": 8,
+            "fn": 17,
+            "tn": 86,
+            "precision": 0.2,
+            "recall": 0.10526315789473684,
+            "prevalence": 0.168141592920354,
+            "enrichment": 1.1894736842105262,
+            "p": 0.5288806491502283,
+            "n": 113,
+            "contacts": 19,
+            "called": 10
+          },
+          "8.0": {
+            "tp": 2,
+            "fp": 8,
+            "fn": 29,
+            "tn": 74,
+            "precision": 0.2,
+            "recall": 0.06451612903225806,
+            "prevalence": 0.2743362831858407,
+            "enrichment": 0.7290322580645162,
+            "p": 0.8192276674219161,
+            "n": 113,
+            "contacts": 31,
+            "called": 10
+          }
+        },
+        "v4_atom_pesto": {
+          "4.5": {
+            "tp": 3,
+            "fp": 7,
+            "fn": 16,
+            "tn": 87,
+            "precision": 0.3,
+            "recall": 0.15789473684210525,
+            "prevalence": 0.168141592920354,
+            "enrichment": 1.7842105263157892,
+            "p": 0.222304462698728,
+            "n": 113,
+            "contacts": 19,
+            "called": 10
+          },
+          "8.0": {
+            "tp": 3,
+            "fp": 7,
+            "fn": 28,
+            "tn": 75,
+            "precision": 0.3,
+            "recall": 0.0967741935483871,
+            "prevalence": 0.2743362831858407,
+            "enrichment": 1.0935483870967742,
+            "p": 0.5522979476282244,
+            "n": 113,
+            "contacts": 31,
+            "called": 10
+          }
+        }
+      },
+      "auroc": {
+        "s_viral_patch": {
+          "4.5": 0.5624300111982083,
+          "8.0": 0.47088906372934697
+        },
+        "p_pesto_assembly": {
+          "4.5": 0.6080627099664053,
+          "8.0": 0.5688434303697876
+        },
+        "s_viral_unsmoothed": {
+          "4.5": 0.5061590145576708,
+          "8.0": 0.465381589299764
+        },
+        "p_pesto_monomer": {
+          "4.5": 0.593505039193729,
+          "8.0": 0.5483870967741935
+        }
+      }
+    },
+    {
+      "key": "porcine_apn_5lds",
+      "name": "Porcine APN",
+      "apo_id": "5LDS",
+      "cpx_id": "7VPP",
+      "partner_name": "PDCoV Spike RBD",
+      "cpx_deposit_date": "2021-10-17",
+      "gt_meta": {
+        "target_copies": [
+          {
+            "chain": "A",
+            "obs_len": 904,
+            "exact_mapped": 899,
+            "identity": 0.9967
+          },
+          {
+            "chain": "C",
+            "obs_len": 898,
+            "exact_mapped": 895,
+            "identity": 0.9955
+          }
+        ],
+        "partner_chains": {
+          "B": 90
+        },
+        "mapped_n": 893,
+        "mismatches": [
+          [
+            312,
+            "S",
+            "A",
+            330,
+            "P"
+          ],
+          [
+            603,
+            "V",
+            "A",
+            621,
+            "I"
+          ],
+          [
+            312,
+            "S",
+            "C",
+            330,
+            "P"
+          ],
+          [
+            603,
+            "V",
+            "C",
+            621,
+            "I"
+          ]
+        ],
+        "n_mismatches": 4
+      },
+      "test_a": {
+        "buried_seam": 15,
+        "buried_caught": 15,
+        "buried_pct": 100.0,
+        "glue_n": 23,
+        "glue_leaked_to_outer": 0,
+        "monomer_pesto_seam_fp": 0,
+        "assembly_pesto_on_glue": 0,
+        "pesto_seam_fp_removed": 0,
+        "geometric_outer_n": 285,
+        "mapped_outer_n": 281
+      },
+      "methods": {
+        "v4_atom_viral_patch": {
+          "4.5": {
+            "tp": 1,
+            "fp": 9,
+            "fn": 12,
+            "tn": 259,
+            "precision": 0.1,
+            "recall": 0.07692307692307693,
+            "prevalence": 0.046263345195729534,
+            "enrichment": 2.161538461538462,
+            "p": 0.38222384300914314,
+            "n": 281,
+            "contacts": 13,
+            "called": 10
+          },
+          "8.0": {
+            "tp": 1,
+            "fp": 9,
+            "fn": 20,
+            "tn": 251,
+            "precision": 0.1,
+            "recall": 0.047619047619047616,
+            "prevalence": 0.07473309608540925,
+            "enrichment": 1.3380952380952382,
+            "p": 0.5461445260305946,
+            "n": 281,
+            "contacts": 21,
+            "called": 10
+          }
+        },
+        "v4_atom_pesto": {
+          "4.5": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 13,
+            "tn": 258,
+            "precision": 0.0,
+            "recall": 0.0,
+            "prevalence": 0.046263345195729534,
+            "enrichment": 0.0,
+            "p": 1.0,
+            "n": 281,
+            "contacts": 13,
+            "called": 10
+          },
+          "8.0": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 21,
+            "tn": 250,
+            "precision": 0.0,
+            "recall": 0.0,
+            "prevalence": 0.07473309608540925,
+            "enrichment": 0.0,
+            "p": 1.0,
+            "n": 281,
+            "contacts": 21,
+            "called": 10
+          }
+        }
+      },
+      "auroc": {
+        "s_viral_patch": {
+          "4.5": 0.5482204362801378,
+          "8.0": 0.5155677655677655
+        },
+        "p_pesto_assembly": {
+          "4.5": 0.31257175660160735,
+          "8.0": 0.3538461538461538
+        },
+        "s_viral_unsmoothed": {
+          "4.5": 0.6093570608495982,
+          "8.0": 0.49413919413919416
+        },
+        "p_pesto_monomer": {
+          "4.5": 0.35275545350172216,
+          "8.0": 0.3994505494505494
+        }
+      }
+    },
+    {
+      "key": "bovine_best2_6vx6",
+      "name": "Bovine Bestrophin-2",
+      "apo_id": "6VX6",
+      "cpx_id": "8ECY",
+      "partner_name": "Bovine Glutamine synthetase",
+      "cpx_deposit_date": "2022-09-02",
+      "gt_meta": {
+        "target_copies": [
+          {
+            "chain": "C",
+            "obs_len": 366,
+            "exact_mapped": 366,
+            "identity": 1.0
+          },
+          {
+            "chain": "E",
+            "obs_len": 366,
+            "exact_mapped": 366,
+            "identity": 1.0
+          },
+          {
+            "chain": "G",
+            "obs_len": 366,
+            "exact_mapped": 366,
+            "identity": 1.0
+          },
+          {
+            "chain": "K",
+            "obs_len": 366,
+            "exact_mapped": 366,
+            "identity": 1.0
+          },
+          {
+            "chain": "N",
+            "obs_len": 366,
+            "exact_mapped": 366,
+            "identity": 1.0
+          }
+        ],
+        "partner_chains": {
+          "A": 371,
+          "B": 371,
+          "D": 371,
+          "F": 371,
+          "H": 371,
+          "I": 371,
+          "J": 371,
+          "L": 371,
+          "M": 371,
+          "Q": 371
+        },
+        "mapped_n": 366,
+        "mismatches": [],
+        "n_mismatches": 0
+      },
+      "test_a": {
+        "buried_seam": 103,
+        "buried_caught": 103,
+        "buried_pct": 100.0,
+        "glue_n": 167,
+        "glue_leaked_to_outer": 0,
+        "monomer_pesto_seam_fp": 119,
+        "assembly_pesto_on_glue": 0,
+        "pesto_seam_fp_removed": 119,
+        "geometric_outer_n": 36,
+        "mapped_outer_n": 36
+      },
+      "methods": {
+        "v4_atom_viral_patch": {
+          "4.5": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 2,
+            "tn": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "prevalence": 0.05555555555555555,
+            "enrichment": 0.0,
+            "p": 1.0,
+            "n": 36,
+            "contacts": 2,
+            "called": 10
+          },
+          "8.0": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 4,
+            "tn": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "prevalence": 0.1111111111111111,
+            "enrichment": 0.0,
+            "p": 1.0,
+            "n": 36,
+            "contacts": 4,
+            "called": 10
+          }
+        },
+        "v4_atom_pesto": {
+          "4.5": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 2,
+            "tn": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "prevalence": 0.05555555555555555,
+            "enrichment": 0.0,
+            "p": 1.0,
+            "n": 36,
+            "contacts": 2,
+            "called": 10
+          },
+          "8.0": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 4,
+            "tn": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "prevalence": 0.1111111111111111,
+            "enrichment": 0.0,
+            "p": 1.0,
+            "n": 36,
+            "contacts": 4,
+            "called": 10
+          }
+        }
+      },
+      "auroc": {
+        "s_viral_patch": {
+          "4.5": 0.05882352941176472,
+          "8.0": 0.03125
+        },
+        "p_pesto_assembly": {
+          "4.5": 0.19117647058823534,
+          "8.0": 0.1796875
+        },
+        "s_viral_unsmoothed": {
+          "4.5": 0.5,
+          "8.0": 0.234375
+        },
+        "p_pesto_monomer": {
+          "4.5": 0.8970588235294117,
+          "8.0": 0.734375
+        }
+      }
+    },
+    {
+      "key": "rice_sps3_9jqs",
+      "name": "Rice SPS3",
+      "apo_id": "9JQS",
+      "cpx_id": "9KAG",
+      "partner_name": "Rice Fibrillin-5 homolog",
+      "cpx_deposit_date": "2024-10-28",
+      "gt_meta": {
+        "target_copies": [
+          {
+            "chain": "B",
+            "obs_len": 326,
+            "exact_mapped": 324,
+            "identity": 0.9939
+          },
+          {
+            "chain": "D",
+            "obs_len": 326,
+            "exact_mapped": 324,
+            "identity": 0.9939
+          }
+        ],
+        "partner_chains": {
+          "A": 205,
+          "C": 205
+        },
+        "mapped_n": 324,
+        "mismatches": [
+          [
+            2,
+            "H",
+            "B",
+            89,
+            "R"
+          ],
+          [
+            3,
+            "M",
+            "B",
+            90,
+            "I"
+          ],
+          [
+            2,
+            "H",
+            "D",
+            89,
+            "R"
+          ],
+          [
+            3,
+            "M",
+            "D",
+            90,
+            "I"
+          ]
+        ],
+        "n_mismatches": 4
+      },
+      "test_a": {
+        "buried_seam": 21,
+        "buried_caught": 21,
+        "buried_pct": 100.0,
+        "glue_n": 34,
+        "glue_leaked_to_outer": 0,
+        "monomer_pesto_seam_fp": 33,
+        "assembly_pesto_on_glue": 3,
+        "pesto_seam_fp_removed": 33,
+        "geometric_outer_n": 104,
+        "mapped_outer_n": 103
+      },
+      "methods": {
+        "v4_atom_viral_patch": {
+          "4.5": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 14,
+            "tn": 79,
+            "precision": 0.0,
+            "recall": 0.0,
+            "prevalence": 0.13592233009708737,
+            "enrichment": 0.0,
+            "p": 1.0,
+            "n": 103,
+            "contacts": 14,
+            "called": 10
+          },
+          "8.0": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 26,
+            "tn": 67,
+            "precision": 0.0,
+            "recall": 0.0,
+            "prevalence": 0.2524271844660194,
+            "enrichment": 0.0,
+            "p": 1.0,
+            "n": 103,
+            "contacts": 26,
+            "called": 10
+          }
+        },
+        "v4_atom_pesto": {
+          "4.5": {
+            "tp": 4,
+            "fp": 6,
+            "fn": 10,
+            "tn": 83,
+            "precision": 0.4,
+            "recall": 0.2857142857142857,
+            "prevalence": 0.13592233009708737,
+            "enrichment": 2.942857142857143,
+            "p": 0.028507160195655062,
+            "n": 103,
+            "contacts": 14,
+            "called": 10
+          },
+          "8.0": {
+            "tp": 6,
+            "fp": 4,
+            "fn": 20,
+            "tn": 73,
+            "precision": 0.6,
+            "recall": 0.23076923076923078,
+            "prevalence": 0.2524271844660194,
+            "enrichment": 2.376923076923077,
+            "p": 0.015450613610235414,
+            "n": 103,
+            "contacts": 26,
+            "called": 10
+          }
+        }
+      },
+      "auroc": {
+        "s_viral_patch": {
+          "4.5": 0.5052166934189406,
+          "8.0": 0.4095904095904096
+        },
+        "p_pesto_assembly": {
+          "4.5": 0.7680577849117175,
+          "8.0": 0.7252747252747254
+        },
+        "s_viral_unsmoothed": {
+          "4.5": 0.5569823434991974,
+          "8.0": 0.4905094905094905
+        },
+        "p_pesto_monomer": {
+          "4.5": 0.8370786516853933,
+          "8.0": 0.8076923076923077
+        }
+      }
+    },
+    {
+      "key": "durian_dzti4_8wfo",
+      "name": "Durian DzTI-4",
+      "apo_id": "8WFO",
+      "cpx_id": "8WK1",
+      "partner_name": "Bovine cationic trypsin",
+      "cpx_deposit_date": "2023-09-26",
+      "gt_meta": {
+        "target_copies": [
+          {
+            "chain": "B",
+            "obs_len": 183,
+            "exact_mapped": 183,
+            "identity": 1.0
+          },
+          {
+            "chain": "D",
+            "obs_len": 182,
+            "exact_mapped": 182,
+            "identity": 1.0
+          }
+        ],
+        "partner_chains": {
+          "A": 223,
+          "C": 223
+        },
+        "mapped_n": 183,
+        "mismatches": [],
+        "n_mismatches": 0
+      },
+      "test_a": {
+        "buried_seam": 10,
+        "buried_caught": 10,
+        "buried_pct": 100.0,
+        "glue_n": 18,
+        "glue_leaked_to_outer": 0,
+        "monomer_pesto_seam_fp": 2,
+        "assembly_pesto_on_glue": 5,
+        "pesto_seam_fp_removed": 2,
+        "geometric_outer_n": 67,
+        "mapped_outer_n": 60
+      },
+      "methods": {
+        "v4_atom_viral_patch": {
+          "4.5": {
+            "tp": 3,
+            "fp": 7,
+            "fn": 16,
+            "tn": 34,
+            "precision": 0.3,
+            "recall": 0.15789473684210525,
+            "prevalence": 0.31666666666666665,
+            "enrichment": 0.9473684210526316,
+            "p": 0.6801288136929877,
+            "n": 60,
+            "contacts": 19,
+            "called": 10
+          },
+          "8.0": {
+            "tp": 8,
+            "fp": 2,
+            "fn": 25,
+            "tn": 25,
+            "precision": 0.8,
+            "recall": 0.24242424242424243,
+            "prevalence": 0.55,
+            "enrichment": 1.4545454545454546,
+            "p": 0.07967755125883519,
+            "n": 60,
+            "contacts": 33,
+            "called": 10
+          }
+        },
+        "v4_atom_pesto": {
+          "4.5": {
+            "tp": 4,
+            "fp": 6,
+            "fn": 15,
+            "tn": 35,
+            "precision": 0.4,
+            "recall": 0.21052631578947367,
+            "prevalence": 0.31666666666666665,
+            "enrichment": 1.2631578947368423,
+            "p": 0.3911801984869705,
+            "n": 60,
+            "contacts": 19,
+            "called": 10
+          },
+          "8.0": {
+            "tp": 6,
+            "fp": 4,
+            "fn": 27,
+            "tn": 23,
+            "precision": 0.6,
+            "recall": 0.18181818181818182,
+            "prevalence": 0.55,
+            "enrichment": 1.0909090909090908,
+            "p": 0.5032331010939377,
+            "n": 60,
+            "contacts": 33,
+            "called": 10
+          }
+        }
+      },
+      "auroc": {
+        "s_viral_patch": {
+          "4.5": 0.6630295250320924,
+          "8.0": 0.6947250280583614
+        },
+        "p_pesto_assembly": {
+          "4.5": 0.5699614890885751,
+          "8.0": 0.5488215488215489
+        },
+        "s_viral_unsmoothed": {
+          "4.5": 0.6662387676508343,
+          "8.0": 0.6161616161616162
+        },
+        "p_pesto_monomer": {
+          "4.5": 0.540436456996149,
+          "8.0": 0.5364758698092031
+        }
+      }
+    }
+  ],
+  "pooled_test_a": {
+    "buried_seam": 155,
+    "buried_caught": 155,
+    "buried_pct": 100.0,
+    "glue_n": 257,
+    "glue_leaked_to_outer": 0,
+    "monomer_pesto_seam_fp": 167,
+    "assembly_pesto_on_glue": 10,
+    "pesto_seam_fp_removed": 167,
+    "geometric_outer_n": 606,
+    "mapped_outer_n": 593
+  },
+  "pooled_test_b": {
+    "v4_atom_viral_patch": {
+      "4.5": {
+        "tp": 6,
+        "fp": 44,
+        "fn": 61,
+        "tn": 482,
+        "precision": 0.12,
+        "recall": 0.08955223880597014,
+        "prevalence": 0.11298482293423272,
+        "enrichment": 1.0620895522388059,
+        "p": 0.5072891631157983,
+        "n": 593,
+        "contacts": 67,
+        "called": 50
+      },
+      "8.0": {
+        "tp": 11,
+        "fp": 39,
+        "fn": 104,
+        "tn": 439,
+        "precision": 0.22,
+        "recall": 0.09565217391304348,
+        "prevalence": 0.19392917369308602,
+        "enrichment": 1.1344347826086956,
+        "p": 0.37109868981062505,
+        "n": 593,
+        "contacts": 115,
+        "called": 50
+      }
+    },
+    "v4_atom_pesto": {
+      "4.5": {
+        "tp": 11,
+        "fp": 39,
+        "fn": 56,
+        "tn": 487,
+        "precision": 0.22,
+        "recall": 0.16417910447761194,
+        "prevalence": 0.11298482293423272,
+        "enrichment": 1.9471641791044776,
+        "p": 0.017078564572464573,
+        "n": 593,
+        "contacts": 67,
+        "called": 50
+      },
+      "8.0": {
+        "tp": 15,
+        "fp": 35,
+        "fn": 100,
+        "tn": 443,
+        "precision": 0.3,
+        "recall": 0.13043478260869565,
+        "prevalence": 0.19392917369308602,
+        "enrichment": 1.5469565217391303,
+        "p": 0.0408743530913938,
+        "n": 593,
+        "contacts": 115,
+        "called": 50
+      }
+    }
+  },
+  "pooled_auroc": {
+    "s_viral_patch": {
+      "4.5": 0.5393422620736621,
+      "8.0": 0.4886665453883937
+    },
+    "p_pesto_assembly": {
+      "4.5": 0.6730889279836558,
+      "8.0": 0.6668910314717118
+    }
+  },
+  "mean_per_protein_auroc": {
+    "v4_atom_viral_patch": {
+      "4.5": 0.4675440390682287,
+      "8.0": 0.4244044533891767
+    },
+    "v4_atom_pesto": {
+      "4.5": 0.48996604223130813,
+      "8.0": 0.47529467166244316
+    }
+  },
+  "spatial_patch_permutation": {
+    "replicates": 1000,
+    "seed": 20261214,
+    "null_mean_tp_4p5": 7.248,
+    "null_mean_tp_8p0": 12.338,
+    "methods": {
+      "v4_atom_viral_patch": {
+        "obs_tp_4p5": 6,
+        "obs_tp_8p0": 11,
+        "p_patch_4p5": 0.6303696303696303,
+        "p_patch_8p0": 0.6123876123876124
+      },
+      "v4_atom_pesto": {
+        "obs_tp_4p5": 11,
+        "obs_tp_8p0": 15,
+        "p_patch_4p5": 0.20679320679320679,
+        "p_patch_8p0": 0.3436563436563437
+      }
+    }
+  },
+  "method_verdicts": {
+    "v4_atom_viral_patch": "FAIL",
+    "v4_atom_pesto": "PARTIAL"
+  },
+  "final_verdict": "PARTIAL"
+}

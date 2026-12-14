@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-14",
+  "corrects": "Empty Cohort 1 was labeled FAIL in the first report.",
+  "corrected_label": "INCONCLUSIVE",
+  "reason": "Zero viruses produce no enrichment, no recall, and no Fisher p. That is absence of a test, not a demonstrated miss.",
+  "unchanged": [
+    "temporal_manifest_v4.json bytes",
+    "0.50 probability cut",
+    "top-10 rule",
+    "s_viral formula",
+    "10.0 A radius",
+    "PASS / MIXED / FAIL definitions for a non-empty Cohort 1",
+    "Cohorts 2 and 3 cannot change the Cohort 1 verdict"
+  ],
+  "manifest_sha256": "3b1d22bc6906b0dc0879ac1ea3d1f685708d154268d2dfd0e3e4fe25e6da7c0c",
+  "synthetic_seed": 20261214
+}

@@ -1,0 +1,558 @@
+{
+  "name": "atom v4.1 unseen homo-oligomer vs hetero-complex benchmark",
+  "locked_before_scoring": true,
+  "locked_on": "2026-12-14",
+  "scores": null,
+  "excluded_pdb_ids": [
+    "2J2J",
+    "2J1K",
+    "1KKE",
+    "3EOY",
+    "3LQ6",
+    "6C6Q",
+    "5I2S",
+    "5OYL",
+    "2X9M",
+    "2VSK",
+    "4XC5",
+    "4ODB",
+    "2ED6"
+  ],
+  "acceptance_rules": {
+    "complex_deposit_date": "> 2021-09-07 (post-PeSTo training cutoff)",
+    "resolution": "<= 3.6 A for both apo and bound complex",
+    "apo_oligomer": "intact homo-oligomer (>= 2 identical polymer chains in Biological Assembly 1)",
+    "entity_length": "100-1022 aa",
+    "modeled_coverage": ">= 80% on target chain A (minor internal gaps allowed via global alignment)",
+    "partner": "distinct physiological protein partner (no antibody/Fab/nanobody/megabody or small-ligand-only)",
+    "sequence_match": "global identity >= 90% and coverage >= 80% of both sequences"
+  },
+  "frozen_v4_methods": {
+    "structural_outer_mask": "has_3d AND mapped AND rsa_assembly >= 0.25 AND delta_rsa < 0.15 AND partner_cn8 < 3",
+    "glue_geometry": "has_3d AND rsa_monomer >= 0.25 AND (delta_rsa >= 0.15 OR partner_cn8 >= 3)",
+    "buried_seam": "glue_geometry AND finite(z_esm) AND rsa_assembly < 0.25",
+    "v4_atom_viral_patch": "s_viral = z_esm + z_mpnn_assembly (zero fitted weights); smoothed by mean over mapped structural outer neighbors within 10.0 A CA radius (including self); Top 10 per target (pos ascending on ties).",
+    "v4_atom_pesto": "PeSTo i_v4_1 channel 0 (i_pp) on intact biological assembly restricted to mapped structural outer mask; Top 10 per target (pos ascending on ties). Seam leakage measured with monomer-only p_pesto >= 0.50."
+  },
+  "statistical_rules": {
+    "contact_cutoffs_A": [
+      4.5,
+      8.0
+    ],
+    "contact_definition": "heavy atoms only (no H/D, altloc blank or A, standard amino acid residues only), union across symmetric oligomer copies in bound complex",
+    "fisher_test": "scipy.stats.fisher_exact([[tp, fp], [fn, tn]], alternative='greater') on pooled mapped structural outer residues",
+    "spatial_patch_permutation": {
+      "replicates": 1000,
+      "seed": 20261214,
+      "patch_radius_A": 10.0,
+      "procedure": "For each replicate, independently on each target sample a random seed outer residue s and form a contiguous 10.0 A CA patch of exact size k = min(10, n_outer): if >= k outer residues lie within 10.0 A CA of s (including s), select s plus k-1 sampled uniformly without replacement from its 10.0 A neighborhood; otherwise take the entire 10.0 A neighborhood and iteratively add a uniform random outer residue within 10.0 A of the current patch (falling back to nearest outer residue only if the 10.0 A connected component has < k residues). Pool TP across targets and compute empirical one-sided p_patch = (1 + count(TP_perm >= TP_obs)) / (1 + 1000)."
+    },
+    "verdict_bar": {
+      "INCONCLUSIVE": "fewer than 2 targets qualify",
+      "PASS": "at least one frozen v4 Top-10 method achieves pooled enrichment > 1.0 at BOTH 4.5 A and 8.0 A, recall > 0, one-sided Fisher p < 0.05 at 8.0 A, spatial-patch permutation p_patch_8p0 < 0.05, AND mean per-protein outer-surface AUROC (8.0 A) > 0.60",
+      "PARTIAL": "enriched (> 1.0 at 8.0 A) with recall > 0 and clears only one significance test (or misses 4.5 A enrichment / mean AUROC > 0.60)",
+      "FAIL": "neither method achieves enrichment > 1.0 at 8.0 A with recall > 0"
+    }
+  },
+  "accepted_pairs": [
+    {
+      "key": "bvdv_e2_4ild",
+      "name": "BVDV-1 E2",
+      "family": "Pestivirus envelope glycoprotein E2",
+      "domain": "veterinary / livestock virus + bovine host receptor",
+      "apo_id": "4ILD",
+      "apo_chains": [
+        "A",
+        "B"
+      ],
+      "apo_oligomer": "dimer",
+      "cpx_id": "26NN",
+      "partner_name": "Bovine CD46 SCR1-2",
+      "apo_meta": {
+        "title": "Crystal structure of truncated Bovine viral diarrhea virus 1 E2 envelope protein",
+        "method": "X-RAY DIFFRACTION",
+        "deposit_date": "2012-12-30",
+        "release_date": "2013-04-10",
+        "resolution": 3.27,
+        "ba1_instances": 2,
+        "symmetry": [
+          {
+            "kind": "Global Symmetry",
+            "oligomeric_state": "Homo 2-mer",
+            "stoichiometry": [
+              "A2"
+            ],
+            "symbol": "C2"
+          }
+        ],
+        "entity_id": "1",
+        "uniprot_ids": [
+          "P19711"
+        ],
+        "organism": "Bovine viral diarrhea virus 1-NADL",
+        "description": "Envelope glycoprotein E2",
+        "entity_length": 253,
+        "chainA_modeled_count": 235,
+        "chainA_modeled_coverage": 0.9289,
+        "chainA_observed_spans": [
+          [
+            6,
+            201
+          ],
+          [
+            208,
+            246
+          ]
+        ],
+        "entity_sequence": "LLEQEDVVEMDDNFEFGLCPCDAKPIVRGKFNTTLLNGPAFQMVCPIGWTGTVSCTSFNMDTLATTVVRTYRRSKPFPHRQGCITQKNLGEDLHNCILGGNWTCVPGDQLLYKGGSIESCKWCGYQFKESEGLPHYPIGKCKLENETGYRLVDSTSCNREGVAIVPQGTLKCKIGKTTVQVIAMDTKLGPMPCRPYEIISSEGPVEKTACTFNYTKTLKNKYFEPRDSYFQQYMLKGEYQYWFDLEVTDHHRD"
+      },
+      "cpx_meta": {
+        "title": "Crystal structure of bovine viral diarrhea virus 1 E2 glycoprotein in complex with bovine CD46 SCR1-2",
+        "method": "X-RAY DIFFRACTION",
+        "deposit_date": "2026-05-07",
+        "release_date": "2026-10-21",
+        "resolution": 3.1,
+        "ba1_instances": 4,
+        "symmetry": [
+          {
+            "kind": "Global Symmetry",
+            "oligomeric_state": "Hetero 4-mer",
+            "stoichiometry": [
+              "A2",
+              "B2"
+            ],
+            "symbol": "C2"
+          }
+        ],
+        "target_entity_id": "1",
+        "target_auth_chains": [
+          "A",
+          "B"
+        ],
+        "partner_entity_id": "2",
+        "partner_auth_chains": [
+          "C",
+          "D"
+        ],
+        "partner_description": "Membrane cofactor protein",
+        "partner_organism": "Bos taurus",
+        "partner_length": 134
+      },
+      "alignment": {
+        "identity": 0.9842,
+        "coverage_apo": 1.0,
+        "coverage_cpx": 0.9768
+      }
+    },
+    {
+      "key": "porcine_apn_5lds",
+      "name": "Porcine APN",
+      "family": "M1 aminopeptidase N ectodomain",
+      "domain": "livestock (Sus scrofa) receptor + porcine coronavirus RBD",
+      "apo_id": "5LDS",
+      "apo_chains": [
+        "A",
+        "B"
+      ],
+      "apo_oligomer": "dimer",
+      "cpx_id": "7VPP",
+      "partner_name": "PDCoV Spike RBD",
+      "apo_meta": {
+        "title": "Structure of the porcine aminopeptidase N ectodomain",
+        "method": "X-RAY DIFFRACTION",
+        "deposit_date": "2016-06-27",
+        "release_date": "2017-04-05",
+        "resolution": 2.0,
+        "ba1_instances": 2,
+        "symmetry": [
+          {
+            "kind": "Global Symmetry",
+            "oligomeric_state": "Homo 2-mer",
+            "stoichiometry": [
+              "A2"
+            ],
+            "symbol": "C2"
+          }
+        ],
+        "entity_id": "1",
+        "uniprot_ids": [
+          "P15145"
+        ],
+        "organism": "Sus scrofa",
+        "description": "Aminopeptidase N",
+        "entity_length": 945,
+        "chainA_modeled_count": 900,
+        "chainA_modeled_coverage": 0.9524,
+        "chainA_observed_spans": [
+          [
+            43,
+            108
+          ],
+          [
+            112,
+            945
+          ]
+        ],
+        "entity_sequence": "YPYDVPDYAGAQPARSPEKNKNAEHVPQAPTSPTITTTAAITLDQSKPWNRYRLPTTLLPDSYNVTLRPYLTPNADGLYIFKGKSIVRFICQEPTDVIIIHSKKLNYTTQGHMVVLRGVGDSQVPEIDRTELVELTEYLVVHLKGSLQPGHMYEMESEFQGELADDLAGFYRSEYMEGNVKKVLATTQMQSTDARKSFPCFDEPAMKATFNITLIHPNNLTALSNMPPKGSSTPLAEDPNWSVTEFETTPVMSTYLLAYIVSEFQSVNETAQNGVLIRIWARPNAIAEGHGMYALNVTGPILNFFANHYNTSYPLPKSDQIALPDFNAGAMENWGLVTYRENALLFDPQSSSISNKERVVTVIAHELAHQWFGNLVTLAWWNDLWLNEGFASYVEYLGADHAEPTWNLKDLIVPGDVYRVMAVDALASSHPLTTPAEEVNTPAQISEMFDSISYSKGASVIRMLSNFLTEDLFKEGLASYLHAFAYQNTTYLDLWEHLQKAVDAQTSIRLPDTVRAIMDRWTLQMGFPVITVDTKTGNISQKHFLLDSESNVTRSSAFDYLWIVPISSIKNGVMQDHYWLRDVSQAQNDLFKTASDDWVLLNVNVTGYFQVNYDEDNWRMIQHQLQTNLSVIPVINRAQVIYDSFNLATAHMVPVTLALDNTLFLNGEKEYMPWQAALSSLSYFSLMFDRSEVYGPMKKYLRKQVEPLFQHFETLTKNWTERPENLMDQYSEINAISTACSNGLPQCENLAKTLFDQWMSDPENNPIHPNLRSTIYCNAIAQGGQDQWDFAWGQLQQAQLVNEADKLRSALACSNEVWLLNRYLGYTLNPDLIRKQDATSTINSIASNVIGQPLAWDFVQSNWKKLFQDYGGGSFSFSNLIQGVTRRFSSEFELQQLEQFKKNNMDVGFGSGTRALEQALEKTKANIKWVKENKEVVLNWFIEHS"
+      },
+      "cpx_meta": {
+        "title": "Structures of a deltacoronavirus spike protein bound to porcine and human receptors indicate the risk of virus adaptation to humans",
+        "method": "X-RAY DIFFRACTION",
+        "deposit_date": "2021-10-17",
+        "release_date": "2022-03-16",
+        "resolution": 2.69,
+        "ba1_instances": 3,
+        "symmetry": [
+          {
+            "kind": "Global Symmetry",
+            "oligomeric_state": "Hetero 3-mer",
+            "stoichiometry": [
+              "A2",
+              "B1"
+            ],
+            "symbol": "C1"
+          },
+          {
+            "kind": "Local Symmetry",
+            "oligomeric_state": "Homo 2-mer",
+            "stoichiometry": [
+              "A2"
+            ],
+            "symbol": "C2"
+          }
+        ],
+        "target_entity_id": "1",
+        "target_auth_chains": [
+          "A",
+          "C"
+        ],
+        "partner_entity_id": "2",
+        "partner_auth_chains": [
+          "B"
+        ],
+        "partner_description": "Spike protein",
+        "partner_organism": "Porcine deltacoronavirus",
+        "partner_length": 127
+      },
+      "alignment": {
+        "identity": 0.9967,
+        "coverage_apo": 0.9587,
+        "coverage_cpx": 0.9945
+      }
+    },
+    {
+      "key": "bovine_best2_6vx6",
+      "name": "Bovine Bestrophin-2",
+      "family": "Bestrophin anion channel",
+      "domain": "livestock (Bos taurus) channel + bovine glutamine synthetase",
+      "apo_id": "6VX6",
+      "apo_chains": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "apo_oligomer": "pentamer",
+      "cpx_id": "8ECY",
+      "partner_name": "Bovine Glutamine synthetase",
+      "apo_meta": {
+        "title": "bestrophin-2 Ca2+-bound state (250 nM Ca2+)",
+        "method": "ELECTRON MICROSCOPY",
+        "deposit_date": "2020-02-21",
+        "release_date": "2020-04-08",
+        "resolution": 3.0,
+        "ba1_instances": 5,
+        "symmetry": [
+          {
+            "kind": "Global Symmetry",
+            "oligomeric_state": "Homo 5-mer",
+            "stoichiometry": [
+              "A5"
+            ],
+            "symbol": "C5"
+          }
+        ],
+        "entity_id": "1",
+        "uniprot_ids": [
+          "E1BF86"
+        ],
+        "organism": "Bos taurus",
+        "description": "Bestrophin",
+        "entity_length": 410,
+        "chainA_modeled_count": 366,
+        "chainA_modeled_coverage": 0.8927,
+        "chainA_observed_spans": [
+          [
+            2,
+            367
+          ]
+        ],
+        "entity_sequence": "MTVTYTARVAKARFGGFSKLLLLWRGSIYKLLWRELLCFLGLFMALSAAYRFVLTEEQKRYFEKLVLYCDRYASLIPVSFVLGFYVTLVVHRWWNQYLSMPLTDALMCVVVGTVHGHDERGRLYRRTLMRYAGLSGVLILRSVSTAVFKRFPTIDHVVEAGFMTREERKKFENLNSSYNKYWVPCVWFCNLAAQARREGRIRDNGAFKLLLEELNVFRSKCGMLFHYDWISVPLVYTQVVTIAVYSYFLACLIGRQFLDPAQGYKDHDLDLCVPIFTLLQFFFYAGWLKVAEQLINPFGEDDDDFETNFLIDRCFQVSMLAVDEMYDDLAMLEKDLYWDAAEARAPYTAATAFLMQQPSFQGSTFDITLAKEDMQFQRQDGLEAPLNEAHGDFLQRLLPVGTGMGTGGLL"
+      },
+      "cpx_meta": {
+        "title": "cryoEM structure of bovine bestrophin-2 and glutamine synthetase complex",
+        "method": "ELECTRON MICROSCOPY",
+        "deposit_date": "2022-09-02",
+        "release_date": "2022-11-02",
+        "resolution": 2.0,
+        "ba1_instances": 15,
+        "symmetry": [
+          {
+            "kind": "Global Symmetry",
+            "oligomeric_state": "Hetero 15-mer",
+            "stoichiometry": [
+              "A10",
+              "B5"
+            ],
+            "symbol": "C5"
+          }
+        ],
+        "target_entity_id": "1",
+        "target_auth_chains": [
+          "C",
+          "E",
+          "G",
+          "K",
+          "N"
+        ],
+        "partner_entity_id": "2",
+        "partner_auth_chains": [
+          "A",
+          "B",
+          "D",
+          "F",
+          "H",
+          "I",
+          "J",
+          "L",
+          "M",
+          "Q"
+        ],
+        "partner_description": "Glutamine synthetase",
+        "partner_organism": "Bos taurus",
+        "partner_length": 373
+      },
+      "alignment": {
+        "identity": 1.0,
+        "coverage_apo": 1.0,
+        "coverage_cpx": 1.0
+      }
+    },
+    {
+      "key": "rice_sps3_9jqs",
+      "name": "Rice SPS3",
+      "family": "Trans-prenyltransferase (solanesyl-diphosphate synthase)",
+      "domain": "agricultural crop (Oryza sativa) plastid enzyme + fibrillin-5",
+      "apo_id": "9JQS",
+      "apo_chains": [
+        "A",
+        "B"
+      ],
+      "apo_oligomer": "dimer",
+      "cpx_id": "9KAG",
+      "partner_name": "Rice Fibrillin-5 homolog",
+      "apo_meta": {
+        "title": "Apo form of Oryza sativa solanesyl diphosphate synthase 3",
+        "method": "X-RAY DIFFRACTION",
+        "deposit_date": "2024-09-28",
+        "release_date": "2025-12-17",
+        "resolution": 1.994,
+        "ba1_instances": 2,
+        "symmetry": [
+          {
+            "kind": "Global Symmetry",
+            "oligomeric_state": "Homo 2-mer",
+            "stoichiometry": [
+              "A2"
+            ],
+            "symbol": "C1"
+          }
+        ],
+        "entity_id": "1",
+        "uniprot_ids": [
+          "Q0INZ4"
+        ],
+        "organism": "Oryza sativa Japonica Group",
+        "description": "Probable solanesyl-diphosphate synthase 3, chloroplastic",
+        "entity_length": 327,
+        "chainA_modeled_count": 325,
+        "chainA_modeled_coverage": 0.9939,
+        "chainA_observed_spans": [
+          [
+            3,
+            327
+          ]
+        ],
+        "entity_sequence": "SHMSVSSLLEVVADDLLKLNNNLKSLVGAENPVLVSAAEQIFGAGGKRLRPALVFLVSRATAELAGLLELTTEHQRLAEIIEMIHTASLIHDDVIDDSGMRRGKETIHQLYGTRVAVLAGDFMFAQSSWFLANLENIEVIKLISQVIKDFASGEIKQASTLFDCDITLDDYLLKSYYKTASLIAASTRSAAIFSGVSTAICEQMYEYGRNLGLSFQVVDDILDFTQSAEQLGKPAGSDLAKGNLTAPVIFALQDEPQLREIIDSEFSETNSLATAIELVHRSGGIKRAHELAREKGEIAIQSLQCLPRSEFRSTLENMVKYNLERID"
+      },
+      "cpx_meta": {
+        "title": "Cryo-EM structure of the SPS3-FBN5 complex in a 2:2 state (class 4)",
+        "method": "ELECTRON MICROSCOPY",
+        "deposit_date": "2024-10-28",
+        "release_date": "2026-05-06",
+        "resolution": 3.6,
+        "ba1_instances": 4,
+        "symmetry": [
+          {
+            "kind": "Global Symmetry",
+            "oligomeric_state": "Hetero 4-mer",
+            "stoichiometry": [
+              "A2",
+              "B2"
+            ],
+            "symbol": "C2"
+          }
+        ],
+        "target_entity_id": "2",
+        "target_auth_chains": [
+          "B",
+          "D"
+        ],
+        "partner_entity_id": "1",
+        "partner_auth_chains": [
+          "A",
+          "C"
+        ],
+        "partner_description": "Fibrillin protein 5 homolog",
+        "partner_organism": "Oryza sativa Japonica Group",
+        "partner_length": 205
+      },
+      "alignment": {
+        "identity": 0.9939,
+        "coverage_apo": 0.9969,
+        "coverage_cpx": 1.0
+      }
+    },
+    {
+      "key": "durian_dzti4_8wfo",
+      "name": "Durian DzTI-4",
+      "family": "Kunitz-type seed trypsin inhibitor",
+      "domain": "agricultural crop (Durio zibethinus) inhibitor + bovine trypsin",
+      "apo_id": "8WFO",
+      "apo_chains": [
+        "A",
+        "B"
+      ],
+      "apo_oligomer": "dimer",
+      "cpx_id": "8WK1",
+      "partner_name": "Bovine cationic trypsin",
+      "apo_meta": {
+        "title": "Durio zibethinus trypsin inhibitor DzTI-4",
+        "method": "X-RAY DIFFRACTION",
+        "deposit_date": "2023-09-20",
+        "release_date": "2024-09-25",
+        "resolution": 1.55,
+        "ba1_instances": 2,
+        "symmetry": [
+          {
+            "kind": "Global Symmetry",
+            "oligomeric_state": "Homo 2-mer",
+            "stoichiometry": [
+              "A2"
+            ],
+            "symbol": "C2"
+          }
+        ],
+        "entity_id": "1",
+        "uniprot_ids": [
+          "A0A6P5Y0F4"
+        ],
+        "organism": "Durio zibethinus",
+        "description": "21 kDa seed protein-like",
+        "entity_length": 194,
+        "chainA_modeled_count": 190,
+        "chainA_modeled_coverage": 0.9794,
+        "chainA_observed_spans": [
+          [
+            1,
+            190
+          ]
+        ],
+        "entity_sequence": "KNEPVLDTDGDELRAGEQYYVVSAIWGAGGGGLALGRLTDQKCPEIVVQRRSDLDYGTPVVFYNLDTKDDIVRRSTDLNIQFVPIRDRLCLTSTVWKIDDYDTSTGKWWVTTDGVIGNPSPQTLQSWFKIEKSGNLGYKFNFCPSVCESCVTLCNDIGRYGHDGQIRLALGENAWPFVFKKASSTIKQVVNAKN"
+      },
+      "cpx_meta": {
+        "title": "Bovine trypsin in complex with Durio zibethinus trypsin inhibitor DzTI-4",
+        "method": "X-RAY DIFFRACTION",
+        "deposit_date": "2023-09-26",
+        "release_date": "2024-10-02",
+        "resolution": 2.0,
+        "ba1_instances": 4,
+        "symmetry": [
+          {
+            "kind": "Global Symmetry",
+            "oligomeric_state": "Hetero 4-mer",
+            "stoichiometry": [
+              "A2",
+              "B2"
+            ],
+            "symbol": "C1"
+          },
+          {
+            "kind": "Local Symmetry",
+            "oligomeric_state": "Homo 2-mer",
+            "stoichiometry": [
+              "A2"
+            ],
+            "symbol": "C2"
+          }
+        ],
+        "target_entity_id": "2",
+        "target_auth_chains": [
+          "B",
+          "D"
+        ],
+        "partner_entity_id": "1",
+        "partner_auth_chains": [
+          "A",
+          "C"
+        ],
+        "partner_description": "Cationic trypsin",
+        "partner_organism": "Bos taurus",
+        "partner_length": 223
+      },
+      "alignment": {
+        "identity": 1.0,
+        "coverage_apo": 1.0,
+        "coverage_cpx": 1.0
+      }
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "apo": "8CI3",
+      "cpx": "26NN",
+      "reason": "Reciprocal Bos taurus CD46 side of 26NN; excluded to keep zero PDB overlap across pairs."
+    },
+    {
+      "apo": "8OFK",
+      "cpx": "8OIH",
+      "reason": "Gallus gallus uricase + uricase (same protein split into two entities by oxidation state, not a distinct partner)."
+    },
+    {
+      "apo": "10LU",
+      "cpx": "8VO5",
+      "reason": "F-actin filament window polymerized with chiral V10 nanoclusters; open polymer filament rather than discrete homo-oligomer."
+    },
+    {
+      "apo": "9J60",
+      "cpx": "9J6X",
+      "reason": "Rice ISA1 homodimer vs ISA1-ISA2 paralogous pseudo-homotrimer (A2B1); excluded in favor of 5 non-paralogous distinct-family pairs."
+    },
+    {
+      "apo": "1YP2",
+      "cpx": "9XUS",
+      "reason": "Potato AGPase small-subunit homotetramer (A4) vs Arabidopsis A2B2 heterotetramer where large subunit replaces oligomer subunits across species."
+    },
+    {
+      "apo": "1GCD",
+      "cpx": "9H6O",
+      "reason": "1GCD is an organophosphoryl-inhibited bovine gamma-chymotrypsin conjugate, not an unbound apo oligomer."
+    },
+    {
+      "apo": "1F88",
+      "cpx": "9NYX",
+      "reason": "Complex partner Mb7 is a camelid megabody (nanobody-scaffold binder); excluded by antibody/nanobody rule."
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+tag,n_genes,n_clusters,n_rows,n_assays,mean_delta_rho,frac_func_gt_zs,boot_mean_delta_rho,boot_ci_lo,boot_ci_hi,boot_p_delta_gt_0,gate_a_1_mean_ge_0.03,gate_a_2_frac_ge_0.60,gate_a_3_ci_lo_gt_0,gate_a_pass
+M1_residual_v2,30,30,124089,42,0.024552779760198516,0.7,0.024226372517930046,0.005590892709465508,0.047708085455056684,0.999,False,True,True,False

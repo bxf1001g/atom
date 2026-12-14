@@ -1,0 +1,16 @@
+{
+  "max_abs_diff": {
+    "rsa_monomer": 2.951464939116022e-08,
+    "rsa_assembly": 2.9171981719144924e-08,
+    "delta_rsa": 3.862194206116776e-08,
+    "partner_cn8": 0.0,
+    "z_esm": 4.900068759083887e-07,
+    "z_mpnn_assembly": 6.661338147750939e-16,
+    "s_viral": 4.900068759638998e-07,
+    "s_viral_patch": 1.3899566603248203e-07,
+    "p_pesto_assembly": 9.974659986866641e-17,
+    "p_pesto_monomer": 1.1102230246251565e-16
+  },
+  "mechanism_label_exact_match": true,
+  "passed": true
+}

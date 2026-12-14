@@ -1,0 +1,1056 @@
+{
+  "manifest_outcome": "NO PAIR PASSED. Zero structures were locked. No PeSTo, ESM-2, ProteinMPNN, or co-crystal contact metric is authorized on a new 2023-2026 target.",
+  "verdict": "INCONCLUSIVE",
+  "verdict_reason": "Cohort 1 has zero viruses, so enrichment, recall, and Fisher p are undefined. Test B is INCONCLUSIVE. Held-out and dev numbers in this file are unchanged descriptive rescores.",
+  "heldout": {
+    "targets": [
+      {
+        "outer_n": 155,
+        "methods": {
+          "v4_atom_pesto_discrete": {
+            "4.5": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 14,
+              "tn": 139,
+              "precision": 0.0,
+              "recall": 0.0,
+              "prevalence": 0.09032258064516129,
+              "enrichment": 0.0,
+              "p": 1.0,
+              "n": 155,
+              "contacts": 14,
+              "called": 2
+            },
+            "8.0": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 21,
+              "tn": 132,
+              "precision": 0.0,
+              "recall": 0.0,
+              "prevalence": 0.13548387096774195,
+              "enrichment": 0.0,
+              "p": 1.0,
+              "n": 155,
+              "contacts": 21,
+              "called": 2
+            }
+          },
+          "v4_atom_pesto_top10": {
+            "4.5": {
+              "tp": 0,
+              "fp": 10,
+              "fn": 14,
+              "tn": 131,
+              "precision": 0.0,
+              "recall": 0.0,
+              "prevalence": 0.09032258064516129,
+              "enrichment": 0.0,
+              "p": 1.0,
+              "n": 155,
+              "contacts": 14,
+              "called": 10
+            },
+            "8.0": {
+              "tp": 0,
+              "fp": 10,
+              "fn": 21,
+              "tn": 124,
+              "precision": 0.0,
+              "recall": 0.0,
+              "prevalence": 0.13548387096774195,
+              "enrichment": 0.0,
+              "p": 1.0,
+              "n": 155,
+              "contacts": 21,
+              "called": 10
+            }
+          },
+          "v4_atom_viral_patch_top10": {
+            "4.5": {
+              "tp": 7,
+              "fp": 3,
+              "fn": 7,
+              "tn": 138,
+              "precision": 0.7,
+              "recall": 0.5,
+              "prevalence": 0.09032258064516129,
+              "enrichment": 7.75,
+              "p": 9.753247435422282e-07,
+              "n": 155,
+              "contacts": 14,
+              "called": 10
+            },
+            "8.0": {
+              "tp": 9,
+              "fp": 1,
+              "fn": 12,
+              "tn": 133,
+              "precision": 0.9,
+              "recall": 0.42857142857142855,
+              "prevalence": 0.13548387096774195,
+              "enrichment": 6.642857142857142,
+              "p": 2.4233147217530065e-08,
+              "n": 155,
+              "contacts": 21,
+              "called": 10
+            }
+          }
+        },
+        "auroc": {
+          "p_pesto_assembly": {
+            "4.5": 0.18743667679837894,
+            "8.0": 0.20113717128642505
+          },
+          "p_pesto_monomer": {
+            "4.5": 0.11955420466058765,
+            "8.0": 0.10554371002132196
+          },
+          "s_viral": {
+            "4.5": 0.7659574468085106,
+            "8.0": 0.6751954513148543
+          },
+          "s_viral_patch": {
+            "4.5": 0.8201621073961499,
+            "8.0": 0.835820895522388
+          }
+        },
+        "status": {
+          "v4_atom_pesto_discrete": "FAIL",
+          "v4_atom_pesto_top10": "FAIL",
+          "v4_atom_viral_patch_top10": "PASS"
+        },
+        "name": "VSV G",
+        "pdb_id": "5I2S"
+      },
+      {
+        "outer_n": 128,
+        "methods": {
+          "v4_atom_pesto_discrete": {
+            "4.5": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 19,
+              "tn": 109,
+              "precision": null,
+              "recall": 0.0,
+              "prevalence": 0.1484375,
+              "enrichment": null,
+              "p": null,
+              "n": 128,
+              "contacts": 19,
+              "called": 0
+            },
+            "8.0": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 33,
+              "tn": 95,
+              "precision": null,
+              "recall": 0.0,
+              "prevalence": 0.2578125,
+              "enrichment": null,
+              "p": null,
+              "n": 128,
+              "contacts": 33,
+              "called": 0
+            }
+          },
+          "v4_atom_pesto_top10": {
+            "4.5": {
+              "tp": 8,
+              "fp": 2,
+              "fn": 11,
+              "tn": 107,
+              "precision": 0.8,
+              "recall": 0.42105263157894735,
+              "prevalence": 0.1484375,
+              "enrichment": 5.389473684210526,
+              "p": 2.0059287918865408e-06,
+              "n": 128,
+              "contacts": 19,
+              "called": 10
+            },
+            "8.0": {
+              "tp": 9,
+              "fp": 1,
+              "fn": 24,
+              "tn": 94,
+              "precision": 0.9,
+              "recall": 0.2727272727272727,
+              "prevalence": 0.2578125,
+              "enrichment": 3.490909090909091,
+              "p": 1.6559397066110547e-05,
+              "n": 128,
+              "contacts": 33,
+              "called": 10
+            }
+          },
+          "v4_atom_viral_patch_top10": {
+            "4.5": {
+              "tp": 6,
+              "fp": 4,
+              "fn": 13,
+              "tn": 105,
+              "precision": 0.6,
+              "recall": 0.3157894736842105,
+              "prevalence": 0.1484375,
+              "enrichment": 4.042105263157895,
+              "p": 0.0007140315794241022,
+              "n": 128,
+              "contacts": 19,
+              "called": 10
+            },
+            "8.0": {
+              "tp": 6,
+              "fp": 4,
+              "fn": 27,
+              "tn": 91,
+              "precision": 0.6,
+              "recall": 0.18181818181818182,
+              "prevalence": 0.2578125,
+              "enrichment": 2.327272727272727,
+              "p": 0.01844006260395333,
+              "n": 128,
+              "contacts": 33,
+              "called": 10
+            }
+          }
+        },
+        "auroc": {
+          "p_pesto_assembly": {
+            "4.5": 0.9208112023177208,
+            "8.0": 0.9221690590111643
+          },
+          "p_pesto_monomer": {
+            "4.5": 0.7822308063737324,
+            "8.0": 0.810207336523126
+          },
+          "s_viral": {
+            "4.5": 0.7093191694833414,
+            "8.0": 0.6028708133971291
+          },
+          "s_viral_patch": {
+            "4.5": 0.7943022694350556,
+            "8.0": 0.7023923444976076
+          }
+        },
+        "status": {
+          "v4_atom_pesto_discrete": "FAIL",
+          "v4_atom_pesto_top10": "PASS",
+          "v4_atom_viral_patch_top10": "PASS"
+        },
+        "name": "Hendra G",
+        "pdb_id": "2X9M"
+      },
+      {
+        "outer_n": 40,
+        "methods": {
+          "v4_atom_pesto_discrete": {
+            "4.5": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 8,
+              "tn": 32,
+              "precision": null,
+              "recall": 0.0,
+              "prevalence": 0.2,
+              "enrichment": null,
+              "p": null,
+              "n": 40,
+              "contacts": 8,
+              "called": 0
+            },
+            "8.0": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 11,
+              "tn": 29,
+              "precision": null,
+              "recall": 0.0,
+              "prevalence": 0.275,
+              "enrichment": null,
+              "p": null,
+              "n": 40,
+              "contacts": 11,
+              "called": 0
+            }
+          },
+          "v4_atom_pesto_top10": {
+            "4.5": {
+              "tp": 6,
+              "fp": 4,
+              "fn": 2,
+              "tn": 28,
+              "precision": 0.6,
+              "recall": 0.75,
+              "prevalence": 0.2,
+              "enrichment": 2.9999999999999996,
+              "p": 0.0012352303373975198,
+              "n": 40,
+              "contacts": 8,
+              "called": 10
+            },
+            "8.0": {
+              "tp": 7,
+              "fp": 3,
+              "fn": 4,
+              "tn": 26,
+              "precision": 0.7,
+              "recall": 0.6363636363636364,
+              "prevalence": 0.275,
+              "enrichment": 2.545454545454545,
+              "p": 0.0015034509192104317,
+              "n": 40,
+              "contacts": 11,
+              "called": 10
+            }
+          },
+          "v4_atom_viral_patch_top10": {
+            "4.5": {
+              "tp": 3,
+              "fp": 7,
+              "fn": 5,
+              "tn": 25,
+              "precision": 0.3,
+              "recall": 0.375,
+              "prevalence": 0.2,
+              "enrichment": 1.4999999999999998,
+              "p": 0.3117350392892188,
+              "n": 40,
+              "contacts": 8,
+              "called": 10
+            },
+            "8.0": {
+              "tp": 5,
+              "fp": 5,
+              "fn": 6,
+              "tn": 24,
+              "precision": 0.5,
+              "recall": 0.45454545454545453,
+              "prevalence": 0.275,
+              "enrichment": 1.8181818181818181,
+              "p": 0.07917342589768438,
+              "n": 40,
+              "contacts": 11,
+              "called": 10
+            }
+          }
+        },
+        "auroc": {
+          "p_pesto_assembly": {
+            "4.5": 0.93359375,
+            "8.0": 0.8150470219435736
+          },
+          "p_pesto_monomer": {
+            "4.5": 0.6953125,
+            "8.0": 0.5705329153605015
+          },
+          "s_viral": {
+            "4.5": 0.5625,
+            "8.0": 0.561128526645768
+          },
+          "s_viral_patch": {
+            "4.5": 0.58984375,
+            "8.0": 0.6363636363636364
+          }
+        },
+        "status": {
+          "v4_atom_pesto_discrete": "FAIL",
+          "v4_atom_pesto_top10": "PASS",
+          "v4_atom_viral_patch_top10": "MIXED"
+        },
+        "name": "MRV-1 Lang",
+        "pdb_id": "4XC5"
+      }
+    ],
+    "pooled": {
+      "outer_n": 323,
+      "methods": {
+        "v4_atom_pesto_discrete": {
+          "4.5": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 41,
+            "tn": 280,
+            "precision": 0.0,
+            "recall": 0.0,
+            "prevalence": 0.12693498452012383,
+            "enrichment": 0.0,
+            "p": 1.0,
+            "n": 323,
+            "contacts": 41,
+            "called": 2
+          },
+          "8.0": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 65,
+            "tn": 256,
+            "precision": 0.0,
+            "recall": 0.0,
+            "prevalence": 0.20123839009287925,
+            "enrichment": 0.0,
+            "p": 1.0,
+            "n": 323,
+            "contacts": 65,
+            "called": 2
+          }
+        },
+        "v4_atom_pesto_top10": {
+          "4.5": {
+            "tp": 14,
+            "fp": 16,
+            "fn": 27,
+            "tn": 266,
+            "precision": 0.4666666666666667,
+            "recall": 0.34146341463414637,
+            "prevalence": 0.12693498452012383,
+            "enrichment": 3.6764227642276426,
+            "p": 1.101233781998778e-06,
+            "n": 323,
+            "contacts": 41,
+            "called": 30
+          },
+          "8.0": {
+            "tp": 16,
+            "fp": 14,
+            "fn": 49,
+            "tn": 244,
+            "precision": 0.5333333333333333,
+            "recall": 0.24615384615384617,
+            "prevalence": 0.20123839009287925,
+            "enrichment": 2.6502564102564103,
+            "p": 2.0183784282212057e-05,
+            "n": 323,
+            "contacts": 65,
+            "called": 30
+          }
+        },
+        "v4_atom_viral_patch_top10": {
+          "4.5": {
+            "tp": 16,
+            "fp": 14,
+            "fn": 25,
+            "tn": 268,
+            "precision": 0.5333333333333333,
+            "recall": 0.3902439024390244,
+            "prevalence": 0.12693498452012383,
+            "enrichment": 4.201626016260163,
+            "p": 1.044865252880437e-08,
+            "n": 323,
+            "contacts": 41,
+            "called": 30
+          },
+          "8.0": {
+            "tp": 20,
+            "fp": 10,
+            "fn": 45,
+            "tn": 248,
+            "precision": 0.6666666666666666,
+            "recall": 0.3076923076923077,
+            "prevalence": 0.20123839009287925,
+            "enrichment": 3.3128205128205126,
+            "p": 5.2692197952222326e-09,
+            "n": 323,
+            "contacts": 65,
+            "called": 30
+          }
+        }
+      },
+      "auroc": {
+        "p_pesto_assembly": {
+          "4.5": 0.5703165542293721,
+          "8.0": 0.5748360166964819
+        },
+        "p_pesto_monomer": {
+          "4.5": 0.503719079743989,
+          "8.0": 0.49028026237328565
+        },
+        "s_viral": {
+          "4.5": 0.7031655422937209,
+          "8.0": 0.6209898628503279
+        },
+        "s_viral_patch": {
+          "4.5": 0.773049645390071,
+          "8.0": 0.7400715563506262
+        }
+      },
+      "status": {
+        "v4_atom_pesto_discrete": "FAIL",
+        "v4_atom_pesto_top10": "PASS",
+        "v4_atom_viral_patch_top10": "PASS"
+      }
+    }
+  },
+  "dev": {
+    "targets": [
+      {
+        "outer_n": 41,
+        "methods": {
+          "v4_atom_pesto_discrete": {
+            "4.5": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 16,
+              "tn": 25,
+              "precision": null,
+              "recall": 0.0,
+              "prevalence": 0.3902439024390244,
+              "enrichment": null,
+              "p": null,
+              "n": 41,
+              "contacts": 16,
+              "called": 0
+            },
+            "8.0": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 23,
+              "tn": 18,
+              "precision": null,
+              "recall": 0.0,
+              "prevalence": 0.5609756097560976,
+              "enrichment": null,
+              "p": null,
+              "n": 41,
+              "contacts": 23,
+              "called": 0
+            }
+          },
+          "v4_atom_pesto_top10": {
+            "4.5": {
+              "tp": 4,
+              "fp": 6,
+              "fn": 12,
+              "tn": 19,
+              "precision": 0.4,
+              "recall": 0.25,
+              "prevalence": 0.3902439024390244,
+              "enrichment": 1.025,
+              "p": 0.6120438946837798,
+              "n": 41,
+              "contacts": 16,
+              "called": 10
+            },
+            "8.0": {
+              "tp": 5,
+              "fp": 5,
+              "fn": 18,
+              "tn": 13,
+              "precision": 0.5,
+              "recall": 0.21739130434782608,
+              "prevalence": 0.5609756097560976,
+              "enrichment": 0.8913043478260869,
+              "p": 0.792188529993408,
+              "n": 41,
+              "contacts": 23,
+              "called": 10
+            }
+          },
+          "v4_atom_viral_patch_top10": {
+            "4.5": {
+              "tp": 2,
+              "fp": 8,
+              "fn": 14,
+              "tn": 17,
+              "precision": 0.2,
+              "recall": 0.125,
+              "prevalence": 0.3902439024390244,
+              "enrichment": 0.5125,
+              "p": 0.9679275898788093,
+              "n": 41,
+              "contacts": 16,
+              "called": 10
+            },
+            "8.0": {
+              "tp": 5,
+              "fp": 5,
+              "fn": 18,
+              "tn": 13,
+              "precision": 0.5,
+              "recall": 0.21739130434782608,
+              "prevalence": 0.5609756097560976,
+              "enrichment": 0.8913043478260869,
+              "p": 0.792188529993408,
+              "n": 41,
+              "contacts": 23,
+              "called": 10
+            }
+          }
+        },
+        "auroc": {
+          "p_pesto_assembly": {
+            "4.5": 0.5525,
+            "8.0": 0.5338164251207729
+          },
+          "p_pesto_monomer": {
+            "4.5": 0.63,
+            "8.0": 0.7222222222222222
+          },
+          "s_viral": {
+            "4.5": 0.44999999999999996,
+            "8.0": 0.4492753623188406
+          },
+          "s_viral_patch": {
+            "4.5": 0.43374999999999997,
+            "8.0": 0.5084541062801933
+          }
+        },
+        "status": {
+          "v4_atom_pesto_discrete": "FAIL",
+          "v4_atom_pesto_top10": "FAIL",
+          "v4_atom_viral_patch_top10": "FAIL"
+        },
+        "name": "CAV-2 fiber",
+        "pdb_id": "2J2J"
+      },
+      {
+        "outer_n": 36,
+        "methods": {
+          "v4_atom_pesto_discrete": {
+            "4.5": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 10,
+              "tn": 25,
+              "precision": 0.0,
+              "recall": 0.0,
+              "prevalence": 0.2777777777777778,
+              "enrichment": 0.0,
+              "p": 1.0,
+              "n": 36,
+              "contacts": 10,
+              "called": 1
+            },
+            "8.0": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 12,
+              "tn": 23,
+              "precision": 1.0,
+              "recall": 0.07692307692307693,
+              "prevalence": 0.3611111111111111,
+              "enrichment": 2.769230769230769,
+              "p": 0.36111111111111105,
+              "n": 36,
+              "contacts": 13,
+              "called": 1
+            }
+          },
+          "v4_atom_pesto_top10": {
+            "4.5": {
+              "tp": 3,
+              "fp": 7,
+              "fn": 7,
+              "tn": 19,
+              "precision": 0.3,
+              "recall": 0.3,
+              "prevalence": 0.2777777777777778,
+              "enrichment": 1.0799999999999998,
+              "p": 0.5796021411901802,
+              "n": 36,
+              "contacts": 10,
+              "called": 10
+            },
+            "8.0": {
+              "tp": 5,
+              "fp": 5,
+              "fn": 8,
+              "tn": 18,
+              "precision": 0.5,
+              "recall": 0.38461538461538464,
+              "prevalence": 0.3611111111111111,
+              "enrichment": 1.3846153846153846,
+              "p": 0.24345405570459555,
+              "n": 36,
+              "contacts": 13,
+              "called": 10
+            }
+          },
+          "v4_atom_viral_patch_top10": {
+            "4.5": {
+              "tp": 4,
+              "fp": 6,
+              "fn": 6,
+              "tn": 20,
+              "precision": 0.4,
+              "recall": 0.4,
+              "prevalence": 0.2777777777777778,
+              "enrichment": 1.44,
+              "p": 0.2690589398532865,
+              "n": 36,
+              "contacts": 10,
+              "called": 10
+            },
+            "8.0": {
+              "tp": 4,
+              "fp": 6,
+              "fn": 9,
+              "tn": 17,
+              "precision": 0.4,
+              "recall": 0.3076923076923077,
+              "prevalence": 0.3611111111111111,
+              "enrichment": 1.1076923076923078,
+              "p": 0.5274069954270177,
+              "n": 36,
+              "contacts": 13,
+              "called": 10
+            }
+          }
+        },
+        "auroc": {
+          "p_pesto_assembly": {
+            "4.5": 0.5923076923076922,
+            "8.0": 0.68561872909699
+          },
+          "p_pesto_monomer": {
+            "4.5": 0.3923076923076923,
+            "8.0": 0.5284280936454849
+          },
+          "s_viral": {
+            "4.5": 0.6230769230769231,
+            "8.0": 0.5752508361204014
+          },
+          "s_viral_patch": {
+            "4.5": 0.7692307692307693,
+            "8.0": 0.6404682274247492
+          }
+        },
+        "status": {
+          "v4_atom_pesto_discrete": "MIXED",
+          "v4_atom_pesto_top10": "MIXED",
+          "v4_atom_viral_patch_top10": "MIXED"
+        },
+        "name": "MRV-3 T3D",
+        "pdb_id": "1KKE"
+      },
+      {
+        "outer_n": 97,
+        "methods": {
+          "v4_atom_pesto_discrete": {
+            "4.5": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 13,
+              "tn": 84,
+              "precision": null,
+              "recall": 0.0,
+              "prevalence": 0.13402061855670103,
+              "enrichment": null,
+              "p": null,
+              "n": 97,
+              "contacts": 13,
+              "called": 0
+            },
+            "8.0": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 24,
+              "tn": 73,
+              "precision": null,
+              "recall": 0.0,
+              "prevalence": 0.24742268041237114,
+              "enrichment": null,
+              "p": null,
+              "n": 97,
+              "contacts": 24,
+              "called": 0
+            }
+          },
+          "v4_atom_pesto_top10": {
+            "4.5": {
+              "tp": 7,
+              "fp": 3,
+              "fn": 6,
+              "tn": 81,
+              "precision": 0.7,
+              "recall": 0.5384615384615384,
+              "prevalence": 0.13402061855670103,
+              "enrichment": 5.223076923076923,
+              "p": 1.3362587088493348e-05,
+              "n": 97,
+              "contacts": 13,
+              "called": 10
+            },
+            "8.0": {
+              "tp": 9,
+              "fp": 1,
+              "fn": 15,
+              "tn": 72,
+              "precision": 0.9,
+              "recall": 0.375,
+              "prevalence": 0.24742268041237114,
+              "enrichment": 3.6374999999999997,
+              "p": 7.74534111005128e-06,
+              "n": 97,
+              "contacts": 24,
+              "called": 10
+            }
+          },
+          "v4_atom_viral_patch_top10": {
+            "4.5": {
+              "tp": 6,
+              "fp": 4,
+              "fn": 7,
+              "tn": 80,
+              "precision": 0.6,
+              "recall": 0.46153846153846156,
+              "prevalence": 0.13402061855670103,
+              "enrichment": 4.476923076923077,
+              "p": 0.0002766339015139209,
+              "n": 97,
+              "contacts": 13,
+              "called": 10
+            },
+            "8.0": {
+              "tp": 10,
+              "fp": 0,
+              "fn": 14,
+              "tn": 73,
+              "precision": 1.0,
+              "recall": 0.4166666666666667,
+              "prevalence": 0.24742268041237114,
+              "enrichment": 4.041666666666666,
+              "p": 1.559464653030459e-07,
+              "n": 97,
+              "contacts": 24,
+              "called": 10
+            }
+          }
+        },
+        "auroc": {
+          "p_pesto_assembly": {
+            "4.5": 0.9532967032967034,
+            "8.0": 0.946917808219178
+          },
+          "p_pesto_monomer": {
+            "4.5": 0.8351648351648352,
+            "8.0": 0.8590182648401827
+          },
+          "s_viral": {
+            "4.5": 0.8296703296703297,
+            "8.0": 0.773972602739726
+          },
+          "s_viral_patch": {
+            "4.5": 0.9578754578754579,
+            "8.0": 0.949486301369863
+          }
+        },
+        "status": {
+          "v4_atom_pesto_discrete": "FAIL",
+          "v4_atom_pesto_top10": "PASS",
+          "v4_atom_viral_patch_top10": "PASS"
+        },
+        "name": "MNoV P",
+        "pdb_id": "3LQ6"
+      }
+    ],
+    "pooled": {
+      "outer_n": 174,
+      "methods": {
+        "v4_atom_pesto_discrete": {
+          "4.5": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 39,
+            "tn": 134,
+            "precision": 0.0,
+            "recall": 0.0,
+            "prevalence": 0.22413793103448276,
+            "enrichment": 0.0,
+            "p": 1.0,
+            "n": 174,
+            "contacts": 39,
+            "called": 1
+          },
+          "8.0": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 59,
+            "tn": 114,
+            "precision": 1.0,
+            "recall": 0.016666666666666666,
+            "prevalence": 0.3448275862068966,
+            "enrichment": 2.9,
+            "p": 0.3448275862068966,
+            "n": 174,
+            "contacts": 60,
+            "called": 1
+          }
+        },
+        "v4_atom_pesto_top10": {
+          "4.5": {
+            "tp": 14,
+            "fp": 16,
+            "fn": 25,
+            "tn": 119,
+            "precision": 0.4666666666666667,
+            "recall": 0.358974358974359,
+            "prevalence": 0.22413793103448276,
+            "enrichment": 2.082051282051282,
+            "p": 0.001013230205438882,
+            "n": 174,
+            "contacts": 39,
+            "called": 30
+          },
+          "8.0": {
+            "tp": 19,
+            "fp": 11,
+            "fn": 41,
+            "tn": 103,
+            "precision": 0.6333333333333333,
+            "recall": 0.31666666666666665,
+            "prevalence": 0.3448275862068966,
+            "enrichment": 1.8366666666666664,
+            "p": 0.00038072839852408514,
+            "n": 174,
+            "contacts": 60,
+            "called": 30
+          }
+        },
+        "v4_atom_viral_patch_top10": {
+          "4.5": {
+            "tp": 12,
+            "fp": 18,
+            "fn": 27,
+            "tn": 117,
+            "precision": 0.4,
+            "recall": 0.3076923076923077,
+            "prevalence": 0.22413793103448276,
+            "enrichment": 1.7846153846153847,
+            "p": 0.013503430890051713,
+            "n": 174,
+            "contacts": 39,
+            "called": 30
+          },
+          "8.0": {
+            "tp": 19,
+            "fp": 11,
+            "fn": 41,
+            "tn": 103,
+            "precision": 0.6333333333333333,
+            "recall": 0.31666666666666665,
+            "prevalence": 0.3448275862068966,
+            "enrichment": 1.8366666666666664,
+            "p": 0.00038072839852408514,
+            "n": 174,
+            "contacts": 60,
+            "called": 30
+          }
+        }
+      },
+      "auroc": {
+        "p_pesto_assembly": {
+          "4.5": 0.6769230769230768,
+          "8.0": 0.7450292397660819
+        },
+        "p_pesto_monomer": {
+          "4.5": 0.5952516619183286,
+          "8.0": 0.6960526315789473
+        },
+        "s_viral": {
+          "4.5": 0.6442545109211776,
+          "8.0": 0.6252923976608188
+        },
+        "s_viral_patch": {
+          "4.5": 0.7243114909781576,
+          "8.0": 0.7335526315789473
+        }
+      },
+      "status": {
+        "v4_atom_pesto_discrete": "MIXED",
+        "v4_atom_pesto_top10": "PASS",
+        "v4_atom_viral_patch_top10": "PASS"
+      }
+    }
+  },
+  "seams": [
+    {
+      "glue_n": 25,
+      "monomer_ge_glue": 16,
+      "assembly_ge_glue": 0,
+      "geometric_outer_n": 158,
+      "monomer_ge_outer": 6,
+      "assembly_ge_outer": 2,
+      "seam_fp_removed": 16,
+      "name": "VSV G",
+      "pdb_id": "5I2S",
+      "cohort": "heldout"
+    },
+    {
+      "glue_n": 25,
+      "monomer_ge_glue": 24,
+      "assembly_ge_glue": 0,
+      "geometric_outer_n": 136,
+      "monomer_ge_outer": 8,
+      "assembly_ge_outer": 0,
+      "seam_fp_removed": 24,
+      "name": "Hendra G",
+      "pdb_id": "2X9M",
+      "cohort": "heldout"
+    },
+    {
+      "glue_n": 48,
+      "monomer_ge_glue": 44,
+      "assembly_ge_glue": 4,
+      "geometric_outer_n": 40,
+      "monomer_ge_outer": 1,
+      "assembly_ge_outer": 0,
+      "seam_fp_removed": 44,
+      "name": "MRV-1 Lang",
+      "pdb_id": "4XC5",
+      "cohort": "heldout"
+    },
+    {
+      "glue_n": 40,
+      "monomer_ge_glue": 22,
+      "assembly_ge_glue": 0,
+      "geometric_outer_n": 41,
+      "monomer_ge_outer": 3,
+      "assembly_ge_outer": 0,
+      "seam_fp_removed": 22,
+      "name": "CAV-2 fiber",
+      "pdb_id": "2J2J",
+      "cohort": "dev"
+    },
+    {
+      "glue_n": 75,
+      "monomer_ge_glue": 73,
+      "assembly_ge_glue": 6,
+      "geometric_outer_n": 46,
+      "monomer_ge_outer": 9,
+      "assembly_ge_outer": 3,
+      "seam_fp_removed": 73,
+      "name": "MRV-3 T3D",
+      "pdb_id": "1KKE",
+      "cohort": "dev"
+    },
+    {
+      "glue_n": 39,
+      "monomer_ge_glue": 34,
+      "assembly_ge_glue": 0,
+      "geometric_outer_n": 108,
+      "monomer_ge_outer": 11,
+      "assembly_ge_outer": 0,
+      "seam_fp_removed": 34,
+      "name": "MNoV P",
+      "pdb_id": "3LQ6",
+      "cohort": "dev"
+    }
+  ],
+  "vp28_seam": {
+    "glue_n": 30,
+    "monomer_ge_glue": 24,
+    "assembly_ge_glue": 0,
+    "geometric_outer_n": 34,
+    "monomer_ge_outer": 3,
+    "assembly_ge_outer": 0,
+    "seam_fp_removed": 24,
+    "name": "WSSV VP28",
+    "pdb_id": "2ED6",
+    "cohort": "vp28"
+  },
+  "verdict_amendment": "verdict_amendment_v4.json"
+}

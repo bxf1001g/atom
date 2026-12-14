@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "atom"
+message: "If you use this software or the WSSV VP28 case study, please cite this release."
+type: software
+version: "4.1.0"
+date-released: "2026-12-14"
+abstract: >-
+  Assembly-aware structural interface auditing for homo-oligomeric proteins.
+  atom masks oligomer seams, checks whether a rigid cavity can pass a probe,
+  filters docking poses by membrane axis, and ranks the remaining outer surface.
+  The v4.1 unseen benchmark is PARTIAL: PeSTo is enriched at 4.5 and 8.0 angstroms
+  by a residue-level Fisher test and does not clear a spatial-patch permutation test.
+authors:
+  - name: "atom contributors"
+keywords:
+  - protein complex
+  - oligomer
+  - interface prediction
+  - WSSV
+  - VP28

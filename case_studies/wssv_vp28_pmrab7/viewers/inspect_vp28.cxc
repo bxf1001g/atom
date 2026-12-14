@@ -1,0 +1,43 @@
+# WSSV VP28 trimer — one-click ChimeraX view
+# From this directory:
+#   chimerax inspect_vp28.cxc
+#
+# Shown by default: intact 2ED6 biological trimer (chains A, B, C).
+# Loaded and hidden: three PmRab7 poses (chain R). Show one with:
+#   show #2 models
+#   show #3 models
+#   show #4 models
+
+open ../structures/vp28_trimer_ABC_clean.pdb
+open ../structures/cluspro_balanced_rank0_G113_Q114.pdb
+open ../structures/cluspro_electrostatic_rank00_K131_D164.pdb
+open ../structures/hdock_model1.pdb
+
+name #1 VP28 trimer 2ED6
+name #2 ClusPro balanced rank 0 (G113-Q114)
+name #3 ClusPro electrostatic rank 00 (K131/D164)
+name #4 HDOCK model 1
+
+hide #2-4 models
+cartoon #1
+color #1 #d0d0d0
+
+# MAb C-33 linear epitope L98-G105. G105 is recoloured below as a v4 consensus hit.
+color #1/A,B,C:98-105 #56B4E9
+# v4 consensus hits present in both Top-10 lists
+color #1/A,B,C:105,145 #0072B2
+# v2 outer candidates
+color #1/A,B,C:113,127,129,131,164,166,167,170 #E69F00
+# sealed axial cavity M139 / N154 / S156
+color #1/A,B,C:139,154,156 #D55E00
+# oligomer-glue seam
+color #1/A,B,C:44 #CC79A7
+
+select #1/A,B,C:44,98-105,113,127,129,131,139,145,154,156,164,166,167,170
+show sel atoms
+style sel stick
+~select
+
+2dlabels create legend text "Orange v2 outer (G113 N127 S129 K131 D164 D166 E167 T170). Blue v4 consensus (G105, P145; G105 is also the exposed end of MAb C-33). Pink I44 glue. Vermillion sealed cavity M139/N154/S156. Sky L98-E104." size 16 xpos 0.01 ypos 0.97 color black
+
+view #1

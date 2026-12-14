@@ -1,0 +1,228 @@
+table,landmark,pos,wt_aa,rsa_monomer,rsa_assembly,delta_rsa,partner_cn8,z_esm,z_mpnn,delta_mpnn,mechanism_label,exposed_and_conserved,metric,value,detail
+scanner,C_region_35_95,35,K,0.586,0.586,0.0,0,-0.281,1.102,-4.672,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,36,T,0.409,0.244,0.165,6,-0.435,1.521,-5.548,Oligomer_Interface_Glue,False,,,
+scanner,C_region_35_95,37,I,0.386,0.043,0.343,10,-0.59,1.029,-4.512,Oligomer_Interface_Glue,False,,,
+scanner,C_region_35_95,38,E,0.391,0.391,0.0,2,-0.964,0.534,-3.666,Tolerant_or_Mixed,True,,,
+scanner,C_region_35_95,39,T,0.405,0.405,0.0,3,-0.663,1.506,-5.54,Oligomer_Interface_Glue,False,,,
+scanner,C_region_35_95,40,H,0.276,0.016,0.26,17,2.127,2.228,-6.679,Oligomer_Interface_Glue,False,,,
+scanner,C_region_35_95,41,T,0.249,0.126,0.124,6,0.048,1.529,-5.588,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,42,D,0.42,0.42,0.0,4,0.371,1.52,-0.657,Oligomer_Interface_Glue,False,,,
+scanner,C_region_35_95,43,N,0.248,0.186,0.061,11,0.282,1.244,-4.875,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,44,I,0.452,0.006,0.446,15,-1.024,1.674,-5.638,Oligomer_Interface_Glue,False,,,
+scanner,C_region_35_95,45,E,0.088,0.088,0.0,6,0.431,1.117,-4.676,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,46,T,0.16,0.026,0.134,10,0.234,1.64,-5.685,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,47,N,0.375,0.0,0.375,21,0.799,0.492,-3.61,Oligomer_Interface_Glue,False,,,
+scanner,C_region_35_95,48,M,0.219,0.16,0.059,7,1.165,1.593,-5.577,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,49,D,0.169,0.0,0.169,18,0.506,1.469,-5.248,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,50,E,0.183,0.005,0.178,12,0.728,0.821,-4.248,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,51,N,0.333,0.117,0.215,11,0.381,0.772,-4.116,Oligomer_Interface_Glue,False,,,
+scanner,C_region_35_95,52,L,0.024,0.018,0.006,2,0.135,-1.161,0.044,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,53,R,0.43,0.345,0.085,7,1.222,1.328,-0.44,Oligomer_Interface_Glue,False,,,
+scanner,C_region_35_95,54,I,0.0,0.0,0.0,0,-0.257,-0.501,0.015,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,55,P,0.398,0.398,0.0,0,1.768,-0.994,-0.138,Surface_Structural_Anchor,False,,,
+scanner,C_region_35_95,56,V,0.0,0.0,0.0,0,-0.3,0.148,0.091,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,57,T,0.118,0.118,0.0,0,-0.277,-0.45,-0.342,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,58,A,0.0,0.0,0.0,0,0.067,-1.463,-0.022,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,59,E,0.171,0.171,0.0,0,0.027,0.619,-0.055,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,60,V,0.173,0.173,0.0,0,0.272,-0.811,-0.121,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,61,G,0.366,0.366,0.0,0,0.479,-1.374,-0.07,Surface_Structural_Anchor,False,,,
+scanner,C_region_35_95,62,S,0.106,0.106,0.0,0,-0.342,-0.886,-0.009,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,63,G,0.0,0.0,0.0,0,-0.049,-1.499,-0.007,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,64,Y,0.037,0.037,0.0,0,0.584,-0.727,-0.118,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,65,F,0.0,0.0,0.0,0,0.185,0.386,-0.107,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,66,K,0.104,0.104,0.0,0,0.29,0.551,-0.3,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,67,M,0.045,0.045,0.0,0,1.036,-0.087,-0.059,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,68,T,0.594,0.594,0.0,0,-0.301,1.011,-0.126,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,69,D,0.2,0.2,0.0,0,-0.191,-1.411,-0.051,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,70,V,0.298,0.298,0.0,0,-0.161,2.451,-0.044,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,71,S,0.354,0.354,0.0,1,-0.367,0.467,-0.008,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,72,F,0.166,0.121,0.045,2,0.128,-0.601,0.083,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,73,D,0.527,0.336,0.192,3,-0.016,1.336,-0.234,Oligomer_Interface_Glue,False,,,
+scanner,C_region_35_95,74,S,0.08,0.041,0.039,5,0.079,-1.053,-0.593,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,75,D,0.543,0.217,0.326,13,0.002,0.961,-1.024,Oligomer_Interface_Glue,False,,,
+scanner,C_region_35_95,76,T,0.156,0.062,0.093,12,0.086,0.507,0.47,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,77,L,0.043,0.043,0.0,5,0.346,-1.471,0.001,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,78,G,0.185,0.185,0.0,2,0.053,-1.641,-0.017,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,79,K,0.344,0.344,0.0,0,0.182,-0.409,-0.379,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,80,I,0.0,0.0,0.0,1,-0.044,-1.365,0.09,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,81,K,0.132,0.132,0.0,0,0.671,0.33,-0.085,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,82,I,0.031,0.031,0.0,0,0.389,-0.9,-0.024,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,83,R,0.081,0.081,0.0,0,1.382,0.68,0.048,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,84,N,0.223,0.223,0.0,0,0.93,-0.904,-0.067,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,85,G,0.644,0.644,0.0,0,0.556,-0.84,-0.111,Surface_Structural_Anchor,False,,,
+scanner,C_region_35_95,86,K,0.266,0.266,0.0,0,0.258,0.373,-0.013,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,87,S,0.14,0.14,0.0,0,0.528,-0.58,0.009,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,88,D,0.238,0.238,0.0,0,0.781,-0.487,-0.073,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,89,A,0.415,0.415,0.0,0,0.174,0.001,-0.206,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,90,Q,0.31,0.31,0.0,0,1.006,-0.302,-0.017,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,91,M,0.005,0.005,0.0,0,1.668,-1.299,-0.029,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,92,K,0.421,0.421,0.0,0,0.653,-0.72,-0.07,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,93,E,0.685,0.685,0.0,0,0.659,0.194,0.004,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,94,E,0.193,0.193,0.0,0,0.055,-0.227,-0.058,Tolerant_or_Mixed,False,,,
+scanner,C_region_35_95,95,D,0.541,0.541,0.0,0,0.573,-0.641,-0.048,Tolerant_or_Mixed,False,,,
+scanner,B_mab_c33,98,L,0.03,0.03,0.0,0,0.025,-1.2,-0.011,Tolerant_or_Mixed,False,,,
+scanner,B_mab_c33,99,V,0.007,0.007,0.0,0,0.028,-1.604,-0.017,Tolerant_or_Mixed,False,,,
+scanner,B_mab_c33,100,I,0.043,0.043,0.0,0,-0.212,-1.252,0.01,Tolerant_or_Mixed,False,,,
+scanner,B_mab_c33,101,T,0.007,0.007,0.0,0,-0.49,-0.721,0.003,Tolerant_or_Mixed,False,,,
+scanner,B_mab_c33,102,P,0.014,0.014,0.0,0,0.008,-1.265,-0.041,Tolerant_or_Mixed,False,,,
+scanner,B_mab_c33,103,V,0.174,0.174,0.0,0,0.127,-0.313,0.036,Tolerant_or_Mixed,False,,,
+scanner,B_mab_c33,104,E,0.236,0.236,0.0,0,-0.435,1.259,-0.03,Tolerant_or_Mixed,False,,,
+scanner,B_mab_c33,105,G,0.465,0.465,0.0,1,-0.47,0.986,-0.042,Tolerant_or_Mixed,False,,,
+scanner,A_central_pocket,139,M,0.024,0.0,0.024,5,0.232,1.58,0.017,Tolerant_or_Mixed,False,,,
+scanner,A_central_pocket,154,N,0.134,0.005,0.128,11,1.382,-0.332,-2.246,Tolerant_or_Mixed,False,,,
+scanner,A_central_pocket,156,S,0.138,0.028,0.111,11,0.878,-0.203,-0.093,Tolerant_or_Mixed,False,,,
+geometry,A_central_pocket,,,,,,,,,,,,triad_radial_A,0.3646766647699372,
+geometry,A_central_pocket,,,,,,,,,,,,triad_axial_fraction,0.7474008035155698,
+geometry,A_central_pocket,,,,,,,,,,,,triad_clearance_A,2.474846087634503,
+geometry,A_central_pocket,,,,,,,,,,,,triad_best_clearance_A,2.474846087634503,
+geometry,A_central_pocket,,,,,,,,,,,,triad_largest_gap_deg,62.34671132885416,
+geometry,A_central_pocket,,,,,,,,,,,,nine_radial_A,0.010241614180898567,
+geometry,A_central_pocket,,,,,,,,,,,,nine_axial_fraction,0.7475054145743656,
+geometry,A_central_pocket,,,,,,,,,,,,nine_clearance_A,2.6956589154068387,
+geometry,A_central_pocket,,,,,,,,,,,,nine_best_clearance_A,2.6956589154068387,
+geometry,A_central_pocket,,,,,,,,,,,,nine_largest_gap_deg,61.94127076487311,
+geometry,A_central_pocket,,,,,,,,,,,,center_separation_A,0.36,
+geometry,A_central_pocket,,,,,,,,,,,,distal_bottleneck_A,1.15,
+geometry,A_central_pocket,,,,,,,,,,,,proximal_bottleneck_A,0.97,
+geometry,A_central_pocket,,,,,,,,,,,,curved_probe_nine_A,1.5,
+geometry,A_central_pocket,,,,,,,,,,,,curved_exit_nine,lateral,
+geometry,A_central_pocket,,,,,,,,,,,,curved_probe_triad_A,1.5,
+geometry,A_central_pocket,,,,,,,,,,,,curved_exit_triad,lateral,
+patch_distance,A_central_pocket,,,,,,,,,,,,nine_to_loop127,10.04,B:S156:O -> B:T135:O
+patch_distance,A_central_pocket,,,,,,,,,,,,triad_to_loop127,10.04,B:S156:O -> B:T135:O
+patch_distance,A_central_pocket,,,,,,,,,,,,nine_to_DEDE,14.38,A:S156:C -> A:T170:O
+patch_distance,A_central_pocket,,,,,,,,,,,,triad_to_DEDE,14.38,B:S156:C -> B:T170:O
+patch_distance,A_central_pocket,,,,,,,,,,,,nine_to_G113_Q114,13.52,B:N154:CA -> B:Q114:O
+patch_distance,A_central_pocket,,,,,,,,,,,,triad_to_G113_Q114,13.53,A:N154:CA -> A:Q114:O
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,3.24,1 closest B:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,8.37,2 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,15.61,3 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,12.47,4 closest A:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,9.04,5 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,8.2,6 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,12.61,7 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,15.58,8 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,3.19,9 closest A:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,16.41,10 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,12.43,11 closest C:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,14.79,12 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,11.48,13 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,3.68,14 closest A:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,12.73,15 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,16.1,16 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,2.2,17 closest C:E104 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,17.69,18 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,12.98,19 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,2.41,20 closest C:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,16.5,21 closest A:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,2.22,22 closest B:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,11.34,23 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,12.97,24 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,7.07,25 closest C:V103 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,4.68,26 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,6.22,27 closest A:L98 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,11.59,28 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,4.63,29 closest B:V103 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,13.45,30 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,3.43,31 closest A:E104 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,12.23,32 closest B:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,5.36,33 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,2.36,34 closest A:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,3.24,35 closest B:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,11.7,36 closest C:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,6.35,37 closest B:L98 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,12.27,38 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,3.53,39 closest C:E104 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,15.96,40 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,14.56,41 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,14.88,42 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,14.59,43 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,12.74,44 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,14.47,45 closest A:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,8.72,46 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,3.01,47 closest B:E104 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,13.0,48 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,4.49,49 closest A:V103 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,5.12,50 closest A:V103 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,3.95,51 closest C:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,13.03,52 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,14.91,53 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,6.41,54 closest C:L98 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,3.21,55 closest A:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,13.1,56 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,14.01,57 closest A:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,12.52,58 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,13.7,59 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,3.88,60 closest B:E104 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,9.9,61 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,11.81,62 closest A:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,2.47,63 closest B:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,2.46,64 closest B:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,2.73,65 closest C:E104 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,3.29,66 closest C:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,15.03,67 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,14.64,68 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,13.8,69 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,6.0,70 closest B:V103 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,9.74,71 closest C:I100 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,15.7,72 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,14.54,73 closest B:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,7.98,74 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,14.6,75 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,4.15,76 closest B:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,16.65,77 closest C:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,5.97,78 closest C:V103 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,16.81,79 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,14.89,80 closest C:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,2.99,81 closest B:V103 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,12.8,82 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,14.59,83 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,6.1,84 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,9.28,85 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,15.37,86 closest C:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,3.3,87 closest A:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,12.16,88 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,6.47,89 closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,7.05,90 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,15.1,91 closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,7.85,92 closest A:V99 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,13.02,93 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,17.26,94 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,2.6,95 closest A:E104 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,8.78,96 closest C:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,2.79,97 closest A:G105 within_4.5=True
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,8.95,98 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,13.35,99 closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,HDOCK,6.5,100 closest C:P102 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,ClusPro,12.98,model.000.00.pdb closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,ClusPro,13.08,model.000.01.pdb closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,ClusPro,13.97,model.000.02.pdb closest B:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,ClusPro,21.64,model.000.03.pdb closest A:L98 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,ClusPro,21.67,model.000.04.pdb closest C:L98 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,ClusPro,7.88,model.000.05.pdb closest C:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,ClusPro,8.81,model.000.06.pdb closest A:E104 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,ClusPro,6.43,model.000.07.pdb closest A:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,ClusPro,6.82,model.000.08.pdb closest B:V103 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,ClusPro,6.87,model.000.09.pdb closest C:G105 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,ClusPro,9.76,model.002.00.pdb closest C:I100 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,ClusPro,25.27,model.004.00.pdb closest C:L98 within_4.5=False
+docking_pose,B_mab_c33,,,,,,,,,,,,ClusPro,12.12,model.006.00.pdb closest C:L98 within_4.5=False
+geometry,A_central_pocket,,,,,,,,,,,,center_clearance_A,2.70,"side-chain centroid of M139/N154/S156 on A,B,C; Bondi vdW"
+geometry,A_central_pocket,,,,,,,,,,,,on_axis_distal_neck_A,1.15,min along the distal axis of the max clearance inside a 10 A disk; axial 17.75
+geometry,A_central_pocket,,,,,,,,,,,,on_axis_proximal_neck_A,0.97,same disk toward Thr32; axial -15.25
+geometry,A_central_pocket,,,,,,,,,,,,lattice_0.35A_probe_1.40,open_distal,"6-connected voxels, clearance >= 1.40 A reaches the distal exterior"
+geometry,A_central_pocket,,,,,,,,,,,,lattice_0.35A_probe_1.75,sealed,no 6-connected path to bulk solvent
+geometry,A_central_pocket,,,,,,,,,,,,lattice_0.35A_probe_2.00,sealed,no 6-connected path to bulk solvent
+geometry,A_central_pocket,,,,,,,,,,,,lattice_0.35A_probe_2.20,sealed,"flavonoid-thickness probe, half of 4.4 A"
+geometry,A_central_pocket,,,,,,,,,,,,M139_sidechain_radial_A,10.6,"mean of chains A,B,C"
+geometry,A_central_pocket,,,,,,,,,,,,N154_sidechain_radial_A,5.9,"mean of chains A,B,C; carbonyl O atoms are the nearest wall, 4.22-4.35 A"
+geometry,A_central_pocket,,,,,,,,,,,,S156_sidechain_radial_A,7.6,"mean of chains A,B,C"
+geometry,A_central_pocket,,,,,,,,,,,,triad_edges_A,9.43;17.74;15.47,"A154-B156, B156-C139, C139-A154 side-chain centroids"
+epitope_closest,B_mab_c33,98,L,,,,,,,,,,min_heavy_A,6.22,HDOCK 27
+epitope_closest,B_mab_c33,99,V,,,,,,,,,,min_heavy_A,6.71,HDOCK 27
+epitope_closest,B_mab_c33,100,I,,,,,,,,,,min_heavy_A,8.52,HDOCK 60
+epitope_closest,B_mab_c33,101,T,,,,,,,,,,min_heavy_A,5.78,HDOCK 97
+epitope_closest,B_mab_c33,102,P,,,,,,,,,,min_heavy_A,4.02,HDOCK 60
+epitope_closest,B_mab_c33,103,V,,,,,,,,,,min_heavy_A,2.72,HDOCK 64
+epitope_closest,B_mab_c33,104,E,,,,,,,,,,min_heavy_A,2.2,HDOCK 17
+epitope_closest,B_mab_c33,105,G,,,,,,,,,,min_heavy_A,2.22,HDOCK 22

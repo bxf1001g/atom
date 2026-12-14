@@ -1,0 +1,6 @@
+{
+  "mmseqs_cmd": "easy-cluster --min-seq-id 0.30 -c 0.80 --cov-mode 0 --cluster-mode 1",
+  "n_splits": 5,
+  "random_state": 42,
+  "method": "StratifiedGroupKFold"
+}

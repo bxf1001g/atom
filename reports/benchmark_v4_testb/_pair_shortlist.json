@@ -1,0 +1,601 @@
+{
+  "queries": {
+    "attachment glycoprotein": [
+      "8VYA",
+      "8K80",
+      "8WJB",
+      "26DA",
+      "9VFX",
+      "8FA2",
+      "8X7Z",
+      "8FCG",
+      "8X7X",
+      "8HRI",
+      "8HRJ",
+      "9BBN",
+      "9BHH",
+      "9N2L",
+      "9T74",
+      "9J6D",
+      "9UM0",
+      "8I4F",
+      "27KE",
+      "27KF"
+    ],
+    "hemagglutinin virus": [
+      "9VH4",
+      "9YWT",
+      "9UN1",
+      "9YOI",
+      "8VQN",
+      "9CXT",
+      "9CXU",
+      "9UMY",
+      "7WL5",
+      "9PHS",
+      "9DBX",
+      "8SD4",
+      "9PIB",
+      "8VQL",
+      "8VQQ",
+      "47SS",
+      "24KR",
+      "9CU7",
+      "8PK3",
+      "9DXX"
+    ],
+    "envelope glycoprotein E2": [
+      "9RBR",
+      "8YVY",
+      "8DER",
+      "26NN",
+      "8DWO",
+      "9RBQ",
+      "9W89",
+      "9W8A",
+      "8YVZ",
+      "8IHP",
+      "9UIH",
+      "8TXQ",
+      "8YW1",
+      "8PAG",
+      "8X0L",
+      "8X0M",
+      "8DEE",
+      "9W7J",
+      "8X0K",
+      "9ZXZ"
+    ],
+    "spike glycoprotein trimer": [
+      "7YCZ",
+      "7WWK",
+      "8I3W",
+      "8Z6W",
+      "8Z6R",
+      "8Z6S",
+      "7WWI",
+      "8JIN",
+      "7XJ9",
+      "8UIR",
+      "8UK1",
+      "8UKD",
+      "8UKF",
+      "8V0O",
+      "8V0P",
+      "8V0R",
+      "8V0S",
+      "8V0T",
+      "8V0U",
+      "8V0V"
+    ],
+    "fiber knob": [
+      "28NV",
+      "9TAA",
+      "9TAB",
+      "28NU",
+      "9TAC",
+      "8OFT",
+      "8OFP",
+      "8OFS",
+      "8OFQ",
+      "9FAE",
+      "8OFU",
+      "9FAG",
+      "9FAF",
+      "46EX",
+      "8OFR",
+      "9FAH",
+      "8OFV",
+      "43HQ",
+      "8QJX",
+      "8QJY"
+    ],
+    "ephrin virus": [
+      "9DVD",
+      "8XPV"
+    ],
+    "SLAM virus": [
+      "ERROR RuntimeError"
+    ],
+    "nectin virus": [
+      "9HL2",
+      "9HBK",
+      "9P4F",
+      "8X6B",
+      "9E6Y"
+    ],
+    "CD46 virus": [
+      "26NN",
+      "8QK3",
+      "8QJX",
+      "8QJY"
+    ],
+    "aminopeptidase spike": [
+      "9UEP",
+      "9OW3",
+      "9OW4",
+      "9OW5",
+      "9OW6",
+      "9DAZ",
+      "8Z27",
+      "8YZI",
+      "9XVR",
+      "9XW6"
+    ],
+    "DPP4 spike": [
+      "22DZ",
+      "22DX",
+      "22DY",
+      "22EA",
+      "22EB",
+      "9V2L",
+      "9V2P",
+      "9JMF",
+      "9JMP",
+      "9JMG",
+      "9JMO",
+      "9JMH",
+      "9JMJ",
+      "9JMI",
+      "9JMM",
+      "8ZDX",
+      "8ZE6",
+      "9K9N",
+      "8WKU"
+    ],
+    "JAM-A virus": [
+      "ERROR RuntimeError"
+    ],
+    "coxsackievirus adenovirus receptor": [
+      "ERROR RuntimeError"
+    ],
+    "protruding domain": [
+      "9EDO",
+      "9EDP",
+      "9Y2Z",
+      "9EDM",
+      "9EDQ",
+      "9EDN",
+      "9QVG",
+      "9QVH",
+      "9QVF",
+      "9DQC",
+      "9DR0",
+      "9SIL",
+      "9SIJ",
+      "9SIK",
+      "9SIM",
+      "9OLU",
+      "8V95",
+      "8V96",
+      "8V9A",
+      "9SIN"
+    ],
+    "Langya": [
+      "8K80",
+      "8TVI",
+      "8VWP",
+      "9T5K",
+      "8TVF",
+      "8TVG",
+      "9T5L",
+      "8JZB",
+      "8WJB",
+      "8FMX",
+      "9LEO",
+      "9NZ0",
+      "8DO4",
+      "8DNG",
+      "8DNR",
+      "8TVB"
+    ],
+    "Hendra glycoprotein": [
+      "8JR5",
+      "8DNR",
+      "8JR3",
+      "9SF4",
+      "9SHV",
+      "8VF1",
+      "9V3E",
+      "8DO4",
+      "8DNG",
+      "9LNG",
+      "9V3F",
+      "9DVD",
+      "8JA5"
+    ],
+    "Nipah glycoprotein": [
+      "8DMJ",
+      "8DO4",
+      "8RVN",
+      "9SHW",
+      "9LNG",
+      "8DNG",
+      "7UPA",
+      "7UPK",
+      "9V3E",
+      "9V3F",
+      "8K3C",
+      "7UOP",
+      "7UP9",
+      "7UPB",
+      "7UPD",
+      "8K0C",
+      "9LU3",
+      "8JR5",
+      "8JA5",
+      "9UA9"
+    ],
+    "canine distemper hemagglutinin": [
+      "7ZNY",
+      "8YBF"
+    ],
+    "peste des petits ruminants": [
+      "9VY1",
+      "9VY0"
+    ],
+    "porcine deltacoronavirus spike": [
+      "11ZV",
+      "11ZW",
+      "8R9Y",
+      "8R9Z",
+      "9B2C",
+      "8YZI",
+      "9DF0",
+      "9DEZ",
+      "8R9W",
+      "8R9X"
+    ]
+  },
+  "homomers": [
+    "8K80",
+    "8WJB",
+    "9UN1",
+    "9UMY",
+    "8PAG",
+    "28NV",
+    "9TAA",
+    "9TAB",
+    "28NU",
+    "9TAC",
+    "8OFT",
+    "8OFP",
+    "8OFS",
+    "8OFQ",
+    "9FAE",
+    "8OFU",
+    "9FAG",
+    "9FAF",
+    "8OFR",
+    "9FAH",
+    "8OFV",
+    "43HQ",
+    "9EDO",
+    "9EDP",
+    "9Y2Z",
+    "9EDM",
+    "9EDQ",
+    "9EDN",
+    "9QVG",
+    "9QVH",
+    "9QVF",
+    "9DQC",
+    "9DR0",
+    "9SIM",
+    "9OLU",
+    "8V95",
+    "8V96",
+    "8V9A",
+    "9SIN",
+    "8TVI",
+    "8VWP",
+    "8TVF",
+    "8TVG",
+    "8JZB",
+    "8FMX",
+    "8DO4",
+    "8DNG",
+    "8DNR",
+    "8TVB",
+    "8JR5",
+    "8VF1",
+    "7ZNY",
+    "8YBF"
+  ],
+  "pairs": [
+    {
+      "apo": "43HQ",
+      "complex": "23QC",
+      "apo_title": "Structure of the C-terminal head domain of the Fowl Adenovirus serotype 4 (FAdV-4) fiber-2 protein",
+      "complex_title": "Adeno-associated virus serotype 2 VP1 basic region BR1 mutant in complex with importin alpha 2",
+      "apo_release": "2026-11-18T00:00:00.000+00:00",
+      "complex_release": "2026-10-14T00:00:00.000+00:00",
+      "apo_resolution": [
+        3.22
+      ],
+      "complex_resolution": [
+        2.6
+      ],
+      "apo_instances": 3,
+      "apo_organism": "Fowl aviadenovirus 4",
+      "apo_desc": "Fiber-2",
+      "apo_length": 254,
+      "hosts": [
+        {
+          "description": "Importin subunit alpha-1",
+          "organism": "Mus musculus",
+          "length": 510,
+          "entity_id": "1"
+        }
+      ],
+      "complex_viral": [
+        {
+          "description": "Capsid protein VP1",
+          "organism": "Adeno-associated virus 2 Srivastava/1982",
+          "length": 53,
+          "entity_id": "2"
+        }
+      ]
+    },
+    {
+      "apo": "8DO4",
+      "complex": "9UA9",
+      "apo_title": "Prefusion-stabilized Nipah virus fusion protein, dimer of trimers",
+      "complex_title": "Nipah virus fusion glycoprotein in complex with a broadly neutralizing antibody 1D6",
+      "apo_release": "2023-07-19T00:00:00.000+00:00",
+      "complex_release": "2025-04-09T00:00:00.000+00:00",
+      "apo_resolution": [
+        3.2
+      ],
+      "complex_resolution": [
+        1.99
+      ],
+      "apo_instances": 6,
+      "apo_organism": "Henipavirus nipahense",
+      "apo_desc": "Fusion glycoprotein F0",
+      "apo_length": 543,
+      "hosts": [
+        {
+          "description": "1D6-VL",
+          "organism": "Macaca",
+          "length": 109,
+          "entity_id": "1"
+        },
+        {
+          "description": "1D6 VH",
+          "organism": "Macaca",
+          "length": 125,
+          "entity_id": "2"
+        }
+      ],
+      "complex_viral": [
+        {
+          "description": "Fusion glycoprotein F0",
+          "organism": "Henipavirus nipahense",
+          "length": 450,
+          "entity_id": "3"
+        }
+      ]
+    },
+    {
+      "apo": "8DO4",
+      "complex": "9UAA",
+      "apo_title": "Prefusion-stabilized Nipah virus fusion protein, dimer of trimers",
+      "complex_title": "Nipah virus fusion glycoprotein in complex with a broadly neutralizing antibody 5C8",
+      "apo_release": "2023-07-19T00:00:00.000+00:00",
+      "complex_release": "2025-04-09T00:00:00.000+00:00",
+      "apo_resolution": [
+        3.2
+      ],
+      "complex_resolution": [
+        2.22
+      ],
+      "apo_instances": 6,
+      "apo_organism": "Henipavirus nipahense",
+      "apo_desc": "Fusion glycoprotein F0",
+      "apo_length": 543,
+      "hosts": [
+        {
+          "description": "5C8-VL",
+          "organism": "Macaca",
+          "length": 106,
+          "entity_id": "2"
+        },
+        {
+          "description": "5C8-VH",
+          "organism": "Macaca",
+          "length": 127,
+          "entity_id": "3"
+        }
+      ],
+      "complex_viral": [
+        {
+          "description": "Fusion glycoprotein F0",
+          "organism": "Henipavirus nipahense",
+          "length": 445,
+          "entity_id": "1"
+        }
+      ]
+    },
+    {
+      "apo": "8DNG",
+      "complex": "9UA9",
+      "apo_title": "Prefusion-stabilized Nipah virus fusion protein",
+      "complex_title": "Nipah virus fusion glycoprotein in complex with a broadly neutralizing antibody 1D6",
+      "apo_release": "2023-07-19T00:00:00.000+00:00",
+      "complex_release": "2025-04-09T00:00:00.000+00:00",
+      "apo_resolution": [
+        3.0
+      ],
+      "complex_resolution": [
+        1.99
+      ],
+      "apo_instances": 3,
+      "apo_organism": "Henipavirus nipahense",
+      "apo_desc": "Fusion glycoprotein F0",
+      "apo_length": 442,
+      "hosts": [
+        {
+          "description": "1D6-VL",
+          "organism": "Macaca",
+          "length": 109,
+          "entity_id": "1"
+        },
+        {
+          "description": "1D6 VH",
+          "organism": "Macaca",
+          "length": 125,
+          "entity_id": "2"
+        }
+      ],
+      "complex_viral": [
+        {
+          "description": "Fusion glycoprotein F0",
+          "organism": "Henipavirus nipahense",
+          "length": 450,
+          "entity_id": "3"
+        }
+      ]
+    },
+    {
+      "apo": "8DNG",
+      "complex": "9UAA",
+      "apo_title": "Prefusion-stabilized Nipah virus fusion protein",
+      "complex_title": "Nipah virus fusion glycoprotein in complex with a broadly neutralizing antibody 5C8",
+      "apo_release": "2023-07-19T00:00:00.000+00:00",
+      "complex_release": "2025-04-09T00:00:00.000+00:00",
+      "apo_resolution": [
+        3.0
+      ],
+      "complex_resolution": [
+        2.22
+      ],
+      "apo_instances": 3,
+      "apo_organism": "Henipavirus nipahense",
+      "apo_desc": "Fusion glycoprotein F0",
+      "apo_length": 442,
+      "hosts": [
+        {
+          "description": "5C8-VL",
+          "organism": "Macaca",
+          "length": 106,
+          "entity_id": "2"
+        },
+        {
+          "description": "5C8-VH",
+          "organism": "Macaca",
+          "length": 127,
+          "entity_id": "3"
+        }
+      ],
+      "complex_viral": [
+        {
+          "description": "Fusion glycoprotein F0",
+          "organism": "Henipavirus nipahense",
+          "length": 445,
+          "entity_id": "1"
+        }
+      ]
+    },
+    {
+      "apo": "8DNR",
+      "complex": "9UA9",
+      "apo_title": "Prefusion-stabilized Hendra virus fusion protein",
+      "complex_title": "Nipah virus fusion glycoprotein in complex with a broadly neutralizing antibody 1D6",
+      "apo_release": "2023-07-19T00:00:00.000+00:00",
+      "complex_release": "2025-04-09T00:00:00.000+00:00",
+      "apo_resolution": [
+        2.8
+      ],
+      "complex_resolution": [
+        1.99
+      ],
+      "apo_instances": 3,
+      "apo_organism": "Henipavirus hendraense",
+      "apo_desc": "Fusion glycoprotein F0",
+      "apo_length": 446,
+      "hosts": [
+        {
+          "description": "1D6-VL",
+          "organism": "Macaca",
+          "length": 109,
+          "entity_id": "1"
+        },
+        {
+          "description": "1D6 VH",
+          "organism": "Macaca",
+          "length": 125,
+          "entity_id": "2"
+        }
+      ],
+      "complex_viral": [
+        {
+          "description": "Fusion glycoprotein F0",
+          "organism": "Henipavirus nipahense",
+          "length": 450,
+          "entity_id": "3"
+        }
+      ]
+    },
+    {
+      "apo": "8DNR",
+      "complex": "9UAA",
+      "apo_title": "Prefusion-stabilized Hendra virus fusion protein",
+      "complex_title": "Nipah virus fusion glycoprotein in complex with a broadly neutralizing antibody 5C8",
+      "apo_release": "2023-07-19T00:00:00.000+00:00",
+      "complex_release": "2025-04-09T00:00:00.000+00:00",
+      "apo_resolution": [
+        2.8
+      ],
+      "complex_resolution": [
+        2.22
+      ],
+      "apo_instances": 3,
+      "apo_organism": "Henipavirus hendraense",
+      "apo_desc": "Fusion glycoprotein F0",
+      "apo_length": 446,
+      "hosts": [
+        {
+          "description": "5C8-VL",
+          "organism": "Macaca",
+          "length": 106,
+          "entity_id": "2"
+        },
+        {
+          "description": "5C8-VH",
+          "organism": "Macaca",
+          "length": 127,
+          "entity_id": "3"
+        }
+      ],
+      "complex_viral": [
+        {
+          "description": "Fusion glycoprotein F0",
+          "organism": "Henipavirus nipahense",
+          "length": 445,
+          "entity_id": "1"
+        }
+      ]
+    }
+  ]
+}

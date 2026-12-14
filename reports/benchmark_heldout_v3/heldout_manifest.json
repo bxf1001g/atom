@@ -1,0 +1,207 @@
+{
+  "schema": "atom.heldout_v3.manifest",
+  "locked_at": "2026-12-09T15:00:00Z",
+  "status": "LOCKED_BEFORE_ESM_MPNN_AND_CONTACT_METRICS",
+  "scanner": {
+    "path": "src/atom_universal_scanner.py",
+    "frozen": true,
+    "note": "v2 file is not modified. v3 is applied only in src/benchmark_heldout_v3.py after the scans."
+  },
+  "excluded_pdbs": ["2J2J", "2J1K", "1KKE", "3EOY", "3LQ6", "6C6Q", "2ED6"],
+  "overlap_check": "None of the locked PDB IDs are in excluded_pdbs.",
+  "do_not_touch": [
+    "src/atom_universal_scanner.py",
+    "src/benchmark_known_interfaces.py",
+    "data/benchmark_known_interfaces/",
+    "reports/benchmark_known_interfaces/",
+    "reports/wssv_vp28*",
+    "Phase 3 and Phase 4 outputs"
+  ],
+  "targets": [
+    {
+      "key": "vsv_5i2s",
+      "name": "VSV G prefusion trimer",
+      "organism": "Vesicular stomatitis Indiana virus strain Mudd-Summers",
+      "family": "Rhabdoviridae",
+      "host_context": "livestock pathogen",
+      "oligomer": "homotrimer",
+      "apo_pdb": "5I2S",
+      "crystal_pdb": "5OYL",
+      "rejected_alternate_crystal": {
+        "pdb": "5OY9",
+        "reason": "resolution_combined 3.6 A exceeds 3.5 A. 2J6J returned HTTP 404 and was not used. 5I2S biological assembly 1 is already a 3-copy homotrimer, so the 2J6J fallback was unnecessary."
+      },
+      "uniprot_apo": "P0C2X0",
+      "uniprot_crystal_virus": "B7UCZ5",
+      "apo": {
+        "method": "X-RAY DIFFRACTION",
+        "resolution_A": 3.0,
+        "polymer_entity_count": 1,
+        "polymer_entity_instance_count": 3,
+        "polymer_composition": "homomeric protein",
+        "entity_length": 422,
+        "auth_asym_ids_au": ["A"],
+        "assembly_gen": {"asym_id_list": ["A", "B", "C", "D", "E"], "oper_expression": "1,2,3"},
+        "observed_author_range_chain_A": [1, 413],
+        "observed_segments": 1,
+        "unmodeled_polymer_monomers_in_au": 9,
+        "note": "One AU chain expanded by symmetry operators 1, 2 and 3. Biological assembly 1 is the intact homotrimer. Observed residues 1-413 are one contiguous segment."
+      },
+      "crystal": {
+        "method": "X-RAY DIFFRACTION",
+        "resolution_A": 2.25,
+        "title": "VSV G CR2",
+        "virus_entity": {"description": "Glycoprotein", "organism": "Recombinant vesicular stomatitis Indiana virus rVSV-G/GFP", "length": 410, "auth_chains": ["A"]},
+        "receptor_entity": {"description": "Low-density lipoprotein receptor", "organism": "Homo sapiens", "length": 46, "auth_chains": ["D"], "polymer_type": "Protein"},
+        "observed_virus": {"A": [[1, 410]]},
+        "observed_receptor": {"D": [[40, 85]]},
+        "sequence_vs_apo": "5OYL entity sequence is an exact substring of the 5I2S entity sequence (410/422). No substitutions. The apo C-terminal 12 residues are absent from the co-crystal and will be unmapped."
+      },
+      "receptor_name": "human LDLR CR2",
+      "scan_chain": "A",
+      "chain_map_plan": "Keep the three protein copies in biological assembly 1. Rename to A, B, C if the symmetry file uses other IDs. Chain A is the scan target."
+    },
+    {
+      "key": "hev_2x9m",
+      "name": "Hendra G attachment homodimer",
+      "organism": "Henipavirus hendraense",
+      "family": "Paramyxoviridae",
+      "host_context": "bat/equine pathogen",
+      "oligomer": "homodimer",
+      "apo_pdb": "2X9M",
+      "crystal_pdb": "2VSK",
+      "uniprot": "O89343",
+      "apo": {
+        "method": "X-RAY DIFFRACTION",
+        "resolution_A": 2.9,
+        "polymer_entity_count": 1,
+        "polymer_entity_instance_count": 2,
+        "polymer_composition": "homomeric protein",
+        "entity_length": 420,
+        "au_auth_chains": ["A", "B", "C", "D"],
+        "biological_assembly_1_polypeptide_chains": ["B", "D"],
+        "biological_assembly_1_source": "PDBe assembly API assembly_id 1, entity 1 in_chains B,D, polymeric_count 2, author_and_software_defined_assembly",
+        "observed_author_ranges": {"B": [[186, 603]], "D": [[187, 603]]},
+        "observed_segments_per_chain": 1,
+        "note": "The asymmetric unit contains two dimers. Biological assembly 1 is chains B and D only. Chain B is the scan target and will be renamed to A; chain D will be renamed to B. Both observed ranges are single segments."
+      },
+      "crystal": {
+        "method": "X-RAY DIFFRACTION",
+        "resolution_A": 3.3,
+        "title": "Hendra virus attachment glycoprotein in complex with human cell surface receptor ephrinB2",
+        "virus_entity": {"description": "HEMAGGLUTININ-NEURAMINIDASE", "organism": "Henipavirus hendraense", "length": 416, "auth_chains": ["A", "C"]},
+        "receptor_entity": {"description": "EPHRIN-B2", "organism": "Homo sapiens", "length": 138, "auth_chains": ["B", "D"], "polymer_type": "Protein"},
+        "observed_virus": {"A": [[188, 204], [213, 323], [329, 420], [424, 603]], "C": [[188, 204], [213, 323], [329, 420], [424, 602]]},
+        "observed_receptor": {"B": [[31, 68], [76, 168]], "D": [[31, 68], [76, 168]]},
+        "sequence_vs_apo": "2VSK entity sequence is an exact substring of the 2X9M entity sequence. No substitutions. Internal gaps in the co-crystal are skipped by the aligner; they are not contacts.",
+        "symmetric_copies": "Viral chains A and C are the two crystallographic copies. A mapped apo residue is a contact if either copy is within the cutoff of either receptor chain."
+      },
+      "receptor_name": "human ephrin-B2",
+      "scan_chain": "A"
+    },
+    {
+      "key": "t1l_4xc5",
+      "name": "MRV-1 Lang sigma1 trimer",
+      "organism": "Mammalian orthoreovirus 1 Lang",
+      "family": "Reoviridae",
+      "host_context": "mammalian orthoreovirus, serotype 1 Lang",
+      "oligomer": "homotrimer",
+      "apo_pdb": "4XC5",
+      "crystal_pdb": "4ODB",
+      "uniprot": "P04506",
+      "why_this_replaced_the_examples": "FCV, CDV, BVDV NADL, and the other checked pairs failed a locked filter. This pair passes: non-human virus, chain length inside 120-900, biological assembly 1 is a homotrimer at 2.2 A, one contiguous observed segment on chain A, and the co-crystal is the same UniProt protein bound to JAM-A protein at 3.2 A. It does not share PDB IDs with the dev set. It is a different serotype and UniProt (P04506) from dev-set T3D sigma1 (P03528, 1KKE/3EOY). Same protein family as that dev-set target. Recorded here before any score.",
+      "apo": {
+        "method": "X-RAY DIFFRACTION",
+        "resolution_A": 2.2,
+        "polymer_entity_count": 1,
+        "polymer_entity_instance_count": 3,
+        "polymer_composition": "homomeric protein",
+        "entity_length": 218,
+        "biological_assembly_1_polypeptide_chains": ["A", "B", "C"],
+        "observed_author_ranges": {"A": [[307, 468]], "B": [[307, 467]], "C": [[307, 468]]},
+        "observed_segments_per_chain": 1,
+        "note": "Chain A is the scan target. Observed residues are one contiguous segment, so the frozen scanner substring check can run."
+      },
+      "crystal": {
+        "method": "X-RAY DIFFRACTION",
+        "resolution_A": 3.2,
+        "title": "Crystal structure of the T1L reovirus attachment protein sigma1 in complex with Junctional Adhesion Molecule-A",
+        "virus_entity": {"description": "Outer capsid protein sigma-1", "organism": "Mammalian orthoreovirus 1 Lang", "length": 165, "auth_chains": ["A", "B", "C"], "uniprot": "P04506"},
+        "receptor_entity": {"description": "Junctional adhesion molecule A", "organism": "Homo sapiens", "length": 104, "auth_chains": ["D", "E", "F"], "uniprot": "Q9Y624", "polymer_type": "Protein"},
+        "observed_virus": {"A": [[308, 469]], "B": [[308, 469]], "C": [[308, 469]]},
+        "observed_receptor": {"D": [[28, 129]], "E": [[28, 129]], "F": [[28, 129]]},
+        "sequence_vs_apo": "Global alignment of the two entity sequences: 164/165 identical (0.994). The single mismatch is skipped by the exact-identity rule. Pathogen-chain cutoff remains identity >= 0.90 and coverage >= 0.80 of the crystal chain, the same cutoff as benchmark_known_interfaces."
+      },
+      "receptor_name": "human JAM-A",
+      "scan_chain": "A",
+      "chain_map_plan": "Keep chains A, B, C of biological assembly 1. Chain A is the scan target."
+    }
+  ],
+  "rejections": [
+    {"candidate": "2J6J", "reason": "RCSB core entry HTTP 404. Not used."},
+    {"candidate": "5OY9 VSV G + LDLR CR3", "reason": "resolution_combined 3.6 A > 3.5 A."},
+    {"candidate": "FCV 6GSH / 3M8L / 6GSI", "reason": "Biological assembly 1 is a capsid or portal (180 or 36 polymer instances), not a small homo-oligomer. 6GSI resolution is 3.75 A. No separate P-domain entry whose biological assembly 1 is only the homodimer."},
+    {"candidate": "CDV H 8YBF / 7ZNY", "reason": "8YBF is a homodimer at 3.1 A (L=447) and 7ZNY is a homotetramer at 3.26 A (L=607), but no host-protein-receptor co-crystal exists. 9HBP partners are llama nanobodies at 4.3 A. 7CJQ is a 9-residue peptide in canine MHC, not the H oligomer."},
+    {"candidate": "BVDV NADL E2 4ILD + CD46 26NN", "reason": "Same UniProt P19711 and bovine CD46 is a protein receptor, but 4ILD chain A is observed as two segments (author 783-978 and 985-1023). The internal gap makes the ATOM sequence not an exact substring of the canonical FASTA, so the frozen scanner cannot run. 4JNT is the other NADL E2 dimer and is 4.09 A."},
+    {"candidate": "BVDV E2 2YQ2 + CD46 26NN", "reason": "2YQ2 is a contiguous homodimer at 2.58 A, but it is UniProt Q01499. Alignment to the 26NN NADL construct is 219/252 (0.869), below the 0.90 pathogen-chain cutoff."},
+    {"candidate": "Nipah G 3D11 / 2VWD / 2VSM", "reason": "Biological assembly 1 of 3D11 and of 2VWD is one chain (monomer). 2VWD also has internal gaps. 2VSM is the ephrin complex of a single G chain, not an unbound oligomer."},
+    {"candidate": "PDCoV spike 6BFU and PEDV spike 6U7K", "reason": "Homotrimers, but entity lengths 1024 and 1399 exceed the 900-residue cap."},
+    {"candidate": "FIPV spike 6JX7 + APN 9UEP", "reason": "6JX7 is a homotrimer at 3.31 A but the chain is 1468 residues. 9UEP is a monomeric RBD plus feline APN, not an unbound oligomer."},
+    {"candidate": "SVV 6ADS / 6ADM and FMDV 5NE4 / 5NEM", "reason": "Capsids are heteromers of VP1-VP4, not homo-oligomers. 5NEM integrin reconstruction is 10.8 A."},
+    {"candidate": "RHDV 4X1W / 4X1X", "reason": "Unbound P-domain homodimer is valid, but the co-crystal partner is Lewis Y, a glycan, not a host protein."},
+    {"candidate": "Swine norovirus GII.11 6J0Q", "reason": "Homodimer at 2.0 A, but both chains have an internal unmodeled gap (around author 297-305)."},
+    {"candidate": "Langya G 8K80 and Sosuga HN 6SG8", "reason": "Contiguous homo-oligomers inside the resolution and length caps, but no deposited host-protein-receptor complex. Deposited partners are antibodies."},
+    {"candidate": "Porcine adenovirus 4 fiber 2WST", "reason": "Homotrimer, but the ligand complexes 2WSV and 2WT0 are lactose and N-acetyl-lactosamine, not a protein receptor."},
+    {"candidate": "ASFV p72 6KU9", "reason": "Homotrimer at 2.67 A, but each chain is split into four observed segments, and deposited partners are antibodies rather than a host receptor."},
+    {"candidate": "MHV spike 6VSJ", "reason": "Spike plus murine CEACAM1, but the spike chain is 1275 residues and the reconstruction is 3.94 A. The RBD complex 3R4D is not a viral homo-oligomer and the viral chain is gapped."}
+  ],
+  "fasta_rule": "The scan FASTA is the apo polymer entity sequence. UniProt accessions above are the cross-references. If the crystallized chain is an exact UniProt substring, that UniProt file is stored as the FASTA. If it is not, the RCSB entity sequence is stored instead so the frozen scanner's exact-substring check can run. This choice does not change the locked PDB pair.",
+  "cleaning_rule": "Same as benchmark_known_interfaces: drop HETATM, water, hydrogens, and non-A altlocs; keep one biological oligomer; write REMARK 350 listing the kept chains and an identity BIOMT so detect_assembly returns remark350. Coordinates are not moved.",
+  "ground_truth_rule": {
+    "aligner": "Biopython PairwiseAligner, mode global, match 1, mismatch -1, open -2, extend -0.5",
+    "map": "Map a column only when both indices are non-gap and the amino acids are identical. Mismatches are recorded and left unmapped.",
+    "pathogen_chain": "identity >= 0.90 and compared residues >= 0.80 of that crystal chain length, versus the apo chain sequence",
+    "receptor_chain": "every other polymer chain",
+    "gt_receptor_4p5A": "any heavy atom of a mapped residue within 4.5 A of any heavy atom of any receptor chain, union across symmetric viral copies",
+    "gt_receptor_8p0A": "same test at 8.0 A",
+    "gt_oligomer_glue": "rsa_monomer >= 0.25 AND (delta_rsa >= 0.15 OR partner_cn8 >= 3), on residues with coordinates",
+    "heavy_atoms": "ATOM records only; skip hydrogens and non-A altlocs"
+  },
+  "evaluation_universe": {
+    "structural_outer": "has_3d AND mapped AND rsa_assembly >= 0.25 AND delta_rsa < 0.15 AND partner_cn8 < 3",
+    "test_b_is_only_on": "structural_outer",
+    "test_a_is_on": "the full apo scan, not only the co-crystal overlap"
+  },
+  "call_rules": {
+    "glue_first": "rsa_monomer >= 0.25 AND (delta_rsa >= 0.15 OR partner_cn8 >= 3) is Oligomer_Interface_Glue and is not an outer call",
+    "frozen_v2_outer": "not glue AND rsa_assembly >= 0.25 AND delta_rsa < 0.15 AND partner_cn8 < 3 AND z_esm <= -0.75 AND evo_minus_pocket <= -0.50 AND delta_mpnn is finite AND delta_mpnn > -1.0",
+    "v3_no_esm_gate": "frozen_v2_outer with only the z_esm <= -0.75 term removed",
+    "v3_top10": "within structural_outer, rank by evo_minus_pocket ascending (that is, by -evo_minus_pocket), break ties by pos ascending, take 10 residues per target. Pooled calls are the 30 residues from the three targets, or fewer if a target has fewer than 10 structural outer residues.",
+    "monomer_only_outer": "rsa_monomer >= 0.25 AND z_esm <= -0.75 AND evo_minus_pocket <= -0.50, partners ignored"
+  },
+  "test_a": {
+    "buried_seam": "gt_oligomer_glue AND has_3d AND finite z_esm AND finite rsa_assembly AND rsa_assembly < 0.25",
+    "caught": "buried_seam AND mechanism_label == Oligomer_Interface_Glue",
+    "glue_called_outer": "gt_oligomer_glue AND mechanism_label == True_Outer_Receptor_Target",
+    "seam_fp_removed": "monomer_only_outer AND gt_oligomer_glue AND mechanism_label != True_Outer_Receptor_Target",
+    "PASS": "Pooled buried_seam > 0, caught == buried_seam, glue_called_outer == 0, and seam_fp_removed > 0 on at least 2 targets.",
+    "FAIL": "Anything else. No MIXED bar was defined for Test A in this pre-registration.",
+    "scope": "Held-out targets only. Dev-set viruses are not included."
+  },
+  "test_b": {
+    "metrics": "precision, recall, enrichment = precision / prevalence, one-sided Fisher exact p (alternative greater) on [[tp, fp], [fn, tn]]",
+    "PASS": "Either v3_no_esm_gate or v3_top10, pooled across the three held-out targets, has enrichment > 1.0 at both 4.5 A and 8.0 A, recall > 0, and one-sided Fisher p < 0.05 at 8.0 A. The 4.5 A Fisher p is reported either way.",
+    "MIXED": "Neither call set meets PASS, but at least one is enriched at 8.0 A (enrichment > 1.0) with recall > 0.",
+    "FAIL": "Neither call set is enriched at 8.0 A with recall > 0.",
+    "control": "Frozen v2, with z_esm <= -0.75 kept, is scored on the same residues and is not allowed to change the v3 bar.",
+    "diagnostic_auroc_not_in_verdict": ["-z_esm", "+z_esm", "-evo_minus_pocket", "-z_mpnn_assembly", "+z_mpnn_assembly"],
+    "diagnostic_cutoffs": ["4.5 A", "8.0 A"],
+    "scope": "Pooled held-out targets only. Never mixed with 2J2J, 1KKE, or 3LQ6."
+  },
+  "dev_set_check": {
+    "pdbs": ["2J2J", "1KKE", "3LQ6"],
+    "source": "Existing reports/benchmark_known_interfaces residue tables. No new ESM or ProteinMPNN run. Those files are not overwritten.",
+    "comparison": "v3_no_esm_gate versus frozen v2 on the original three viruses, written only into the held-out report, and kept out of the held-out pooled score."
+  },
+  "scores": null
+}
