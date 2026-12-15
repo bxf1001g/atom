@@ -36,3 +36,8 @@ data/clinvar/clinvar_missense_expanded.csv
 data/clinvar/mmseqs_work/
 data/clinvar/mmseqs_work_phase4/
 reports/phase4_layer_f_features.csv
+
+# Lab handoff. No repository-wide *.pdb rule is set. Large raw and AFDB
+# structures stay ignored via data/**/raw/ and data/cache/.
+!case_studies/wssv_vp28_pmrab7/structures/**/*.pdb
+!case_studies/wssv_vp28_pmrab7/structures/**/*.pdbqt

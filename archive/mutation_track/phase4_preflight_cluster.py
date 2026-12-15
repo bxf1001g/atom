@@ -16,7 +16,7 @@ import numpy as np
 import pandas as pd
 from sklearn.model_selection import StratifiedGroupKFold
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 MMSEQS = ROOT / "tools" / "mmseqs" / "mmseqs" / "bin" / "mmseqs.exe"
 GENE_MAP = ROOT / "data" / "clinvar" / "uniprot_gene_map.json"
 LAYER_F = ROOT / "data" / "clinmave" / "layer_f_pilot.csv"

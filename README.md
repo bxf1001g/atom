@@ -9,7 +9,7 @@ Two frozen scores are used, with no refitting:
 
 The outer mask is `rsa_assembly >= 0.25`, `delta_rsa < 0.15`, and `partner_cn8 < 3`.
 
-This repository also contains earlier mutation-classification experiments (ClinVar, ClinMAVE, ESM-2). Those tracks are documented in `RESEARCH_PROTOCOL.md` and `THIRD_PARTY_BRIEFING.md`. The benchmark claims below are only the oligomer-interface audits.
+Earlier mutation-classification experiments (ClinVar, ClinMAVE, ESM-2) are documented in `RESEARCH_PROTOCOL.md` and `THIRD_PARTY_BRIEFING.md`. Their scripts are in `archive/mutation_track/`. The benchmark claims below are only the oligomer-interface audits.
 
 ## Benchmark summary
 
@@ -48,7 +48,7 @@ Python 3.12 and a CUDA build of PyTorch that matches the GPU. CPU fallback is im
 ```text
 python -m venv .venv
 .venv\Scripts\activate
-pip install torch numpy pandas scipy biopython gemmi transformers
+pip install torch numpy pandas scipy biopython gemmi transformers scikit-learn matplotlib
 ```
 
 Clone the two external models next to the code. Both directories are gitignored.

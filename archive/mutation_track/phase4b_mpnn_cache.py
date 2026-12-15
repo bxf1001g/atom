@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas as pd
 import torch
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 from src.fetch_afdb_features import seq_sha256  # noqa: E402
 from src.fetch_proteinmpnn_features import (  # noqa: E402
     CACHE_DIR,

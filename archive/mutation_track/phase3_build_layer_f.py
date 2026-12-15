@@ -15,7 +15,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import mannwhitneyu
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 CLINMAVE = ROOT / "data" / "clinmave"
 GENE_MAP = ROOT / "data" / "clinvar" / "uniprot_gene_map.json"
 FOLDS = ROOT / "reports" / "splits" / "homology_folds_v1.2.csv"

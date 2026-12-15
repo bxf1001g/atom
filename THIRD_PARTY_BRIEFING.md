@@ -6,6 +6,8 @@
 **Briefing aligns with:** `RESEARCH_PROTOCOL.md` **v1.2** (locked 2026-11-26)  
 **Hardware:** Windows laptop — AMD Ryzen 7, 24 GB RAM, NVIDIA RTX 5060 Laptop GPU (8 GB VRAM)
 
+**Current locations:** The Phase 1–4 and mutation-training scripts named below are in `archive/mutation_track/`. `atom.py`, `display.py`, and `train_stocks.py` are not in the public tree.
+
 ---
 
 ## 1. What the user asked for (intent)

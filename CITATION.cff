@@ -11,7 +11,9 @@ abstract: >-
   The v4.1 unseen benchmark is PARTIAL: PeSTo is enriched at 4.5 and 8.0 angstroms
   by a residue-level Fisher test and does not clear a spatial-patch permutation test.
 authors:
-  - name: "atom contributors"
+  - name: "Kurella Bhanu Chandar"
+    affiliation: "Axonyx Quantum Pvt Ltd"
+repository-code: "https://github.com/bxf1001g/atom"
 keywords:
   - protein complex
   - oligomer

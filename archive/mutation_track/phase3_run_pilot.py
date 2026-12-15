@@ -24,7 +24,7 @@ from sklearn.model_selection import GroupKFold, StratifiedGroupKFold
 from sklearn.preprocessing import StandardScaler
 from transformers import EsmForMaskedLM, EsmTokenizer
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 LAYER = ROOT / "data" / "clinmave" / "layer_f_pilot.csv"
 GENE_MAP = ROOT / "data" / "clinvar" / "uniprot_gene_map.json"
 CACHE_DIR = ROOT / "data" / "cache" / "esm650m_v1.2"

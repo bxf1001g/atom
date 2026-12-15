@@ -11,6 +11,7 @@ from transformers import EsmForMaskedLM, EsmTokenizer
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "archive" / "mutation_track"))
 from phase4_hard_transfer import ensure_m1, cache_path, MODEL_ID  # noqa: E402
 from src.fetch_afdb_features import seq_sha256  # noqa: E402
 
